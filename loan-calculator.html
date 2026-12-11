@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حاسبة القروض والرهن العقاري — القسط الشهري وجدول السداد | Hasiba - حاسبة</title>
+  <meta name="description" content="احسب القسط الشهري للقرض أو التمويل العقاري بدقة مع إجمالي الفوائد والرسوم البيانية وجدول الاستهلاك الشهري الكامل عبر حاسبة." />
+  <link rel="canonical" href="https://hasiba.online/loan-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasiba.online/loan-calculator.html" />
+  <meta property="og:title" content="حاسبة القروض والرهن العقاري | Hasiba - حاسبة" />
+  <meta property="og:description" content="حساب القسط الشهري، إجمالي الفوائد، وجدول السداد الشهري الكامل." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <meta property="og:image:width" content="1254" />
+  <meta property="og:image:height" content="1254" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('hasiba_theme')==='dark')document.documentElement.classList.add('dark');var l=localStorage.getItem('hasiba_lang')||'en';document.documentElement.lang=l;document.documentElement.dir=(l==='ar'||l==='ur')?'rtl':'ltr';}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "حاسبة القروض والرهن العقاري - Hasiba",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "كيف يتم حساب القسط الشهري للقرض؟", "acceptedAnswer": { "@type": "Answer", "text": "يُحسب القسط عبر تحويل الفائدة السنوية إلى شهرية r = annual/12/100 ثم تطبيق معادلة الاستهلاك P * r * (1+r)^n / ((1+r)^n - 1)." } },
+          { "@type": "Question", "name": "ماذا يحدث إذا كانت نسبة الفائدة 0%؟", "acceptedAnswer": { "@type": "Answer", "text": "عند معدل فائدة 0% يُقسم أصل القرض مباشرة على عدد الأشهر P / n دون أي فوائد إضافية." } },
+          { "@type": "Question", "name": "هل يمكنني سداد القرض مبكراً؟", "acceptedAnswer": { "@type": "Answer", "text": "تسمح معظم البنوك بالسداد المبكر، مما يوفر فوائد الأشهر المتبقية مع احتمال وجود رسوم سداد مبكر حسب العقد." } },
+          { "@type": "Question", "name": "كيف تؤثر الدفعة الأولى على القسط؟", "acceptedAnswer": { "@type": "Answer", "text": "خصم الدفعة الأولى يقلل أصل القرض الممول، وبالتالي يخفض القسط الشهري وإجمالي الفوائد." } },
+          { "@type": "Question", "name": "هل الحاسبة تدعم العملات العربية والعالمية؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم، تتغير العملة تلقائياً من القائمة العليا لتشمل 15 عملة منها الدرهم والريال والدينار والجنيه والدولار واليورو." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-calc-id="loan-calculator" data-calc-slug="loan-calculator.html">
+  <header id="site-header" class="site-header"><div class="container header-inner"><a href="index.html" class="brand-link" dir="ltr"><span class="brand-logo-wrap"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" class="brand-logo-img" width="34" height="34" /></span><span class="brand-text"><span class="brand-text-desktop">Hasiba - </span><span>حاسبة</span></span></a><nav class="footer-links" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container">
+    <!-- Google AdSense Here -->
+    <div class="ads-slot ads-header-banner" data-slot="header-banner" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <div class="page-with-sidebar">
+      <div class="calc-main-col">
+    <nav class="breadcrumbs"><a href="index.html" data-i18n="home">Home</a><span>/</span><span data-calc-breadcrumb>Loan &amp; Mortgage Calculator</span></nav>
+
+    <div class="page-hero-head">
+      <h1 id="calc-h1">حاسبة القروض والرهن العقاري — حساب القسط الشهري بدقة</h1>
+      <p id="calc-subtitle" class="page-subtitle">احسب القسط الشهري، إجمالي المدفوعات، إجمالي الفوائد، وجدول السداد الشهري الكامل لأي قرض شخصي أو عقاري.</p>
+    </div>
+
+    <section class="calc-workspace">
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="inputsTitle">بيانات الحساب</h2>
+        <div class="form-grid">
+          <div class="field-group">
+            <label class="field-label" for="loan-amount"><span data-lbl="loanAmount">مبلغ القرض</span><span class="input-addon" data-currency-badge>USD</span></label>
+            <input id="loan-amount" type="number" class="form-input" value="1000000" min="1" step="any" required />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="loan-down"><span data-lbl="downPayment">الدفعة الأولى (اختياري)</span><span class="input-addon" data-currency-badge>USD</span></label>
+            <input id="loan-down" type="number" class="form-input" value="0" min="0" step="any" />
+          </div>
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="loan-rate" data-lbl="interestRate">معدل الفائدة السنوي (%)</label>
+              <input id="loan-rate" type="number" class="form-input" value="5" min="0" max="50" step="0.01" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="loan-duration" data-lbl="duration">مدة السداد</label>
+              <div class="input-row">
+                <input id="loan-duration" type="number" class="form-input" value="5" min="1" step="1" />
+                <select id="loan-unit" class="form-select" style="max-width:120px;">
+                  <option value="years" selected data-lbl="years">سنوات</option>
+                  <option value="months" data-lbl="months">أشهر</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div id="calc-error" class="error-banner" role="alert"></div>
+          <div class="btn-row">
+            <button id="calc-btn" type="button" class="btn btn-primary" data-i18n="calculate">احسب الآن</button>
+            <button id="reset-btn" type="button" class="btn btn-secondary" data-i18n="reset">إعادة ضبط</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="resultsTitle">النتائج الفورية</h2>
+        <div class="result-hero">
+          <div class="result-hero-label" data-lbl="monthlyPayment">القسط الشهري</div>
+          <div id="res-monthly" class="result-hero-value">—</div>
+        </div>
+        <div class="metrics-grid">
+          <div class="metric-box"><div class="metric-label" data-lbl="principal">أصل القرض</div><div id="res-principal" class="metric-value">—</div></div>
+          <div class="metric-box"><div class="metric-label" data-lbl="totalPayment">إجمالي السداد</div><div id="res-total" class="metric-value">—</div></div>
+          <div class="metric-box"><div class="metric-label" data-lbl="totalInterest">إجمالي الفوائد</div><div id="res-interest" class="metric-value">—</div></div>
+        </div>
+        <div class="action-bar">
+          <button type="button" class="action-btn" data-action="copy" data-i18n="copyResult">نسخ النتيجة</button>
+          <button type="button" class="action-btn" data-action="share" data-i18n="share">مشاركة</button>
+          <button type="button" class="action-btn" data-action="print" data-i18n="printPdf">طباعة / PDF</button>
+        </div>
+      </div>
+    </section>
+
+        <!-- Google AdSense Here -->
+    <div class="ads-slot ads-in-calculator" data-slot="in-calculator" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <section class="chart-section">
+      <div class="chart-grid two-charts">
+        <div class="chart-wrap">
+          <h3 class="chart-title" data-lbl="loanChartPieTitle">Principal vs. Total Interest Breakdown</h3>
+          <canvas id="chart-pie" class="chart-canvas"></canvas>
+        </div>
+        <div class="chart-wrap">
+          <h3 class="chart-title" data-lbl="loanChartBarTitle">Remaining Loan Balance Over Time</h3>
+          <canvas id="chart-bar" class="chart-canvas"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="table-section">
+      <h2 class="panel-title" data-lbl="loanTableTitle">Monthly Amortization Schedule</h2>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th data-lbl="colMonth">Month</th>
+              <th data-lbl="monthlyPayment">Monthly Payment</th>
+              <th data-lbl="principal">Principal</th>
+              <th data-lbl="colInterest">Interest</th>
+              <th data-lbl="colBalance">Remaining Balance</th>
+            </tr>
+          </thead>
+          <tbody id="amort-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <article class="seo-article">
+      <h2>ما هي حاسبة القروض والرهن العقاري؟</h2>
+      <p>حاسبة القروض هي أداة مالية تمكّنك من معرفة قيمة القسط الشهري الثابت قبل التوقيع على أي عقد تمويل شخصي أو سكني، مع تفصيل دقيق لما يذهب لسداد أصل المبلغ وما يذهب للفوائد البنكية على مدار كل شهر.</p>
+
+      <h2>معادلة حساب القسط الشهري مع الشرح</h2>
+      <p>تعتمد البنوك على معادلة الاستهلاك القياسية (Amortization Formula):</p>
+      <div class="formula-block">M = P × [ r(1 + r)^n ] / [ (1 + r)^n - 1 ]
+r = Annual Rate / 12 / 100
+n = Years × 12
+If r = 0: M = P / n</div>
+      <p>حيث <strong>P</strong> هو أصل القرض بعد طرح الدفعة الأولى، و<strong>r</strong> معدل الفائدة الشهري، و<strong>n</strong> عدد الأشهر الكلي.</p>
+
+            <!-- Google AdSense Here -->
+      <div class="ads-slot ads-in-article" data-slot="in-article" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+      <h2>مثال تطبيقي بالأرقام خطوة بخطوة</h2>
+      <div class="example-box">
+        <p><strong>المعطيات:</strong> مبلغ القرض = 1,000,000، معدل الفائدة السنوي = 5%، المدة = 5 سنوات (60 شهراً).</p>
+        <ol>
+          <li>نحول الفائدة السنوية إلى شهرية: <code>r = 5 / 12 / 100 = 0.00416667</code>.</li>
+          <li>نحسب عدد الأقساط: <code>n = 5 × 12 = 60 شهراً</code>.</li>
+          <li>نطبق المعادلة: <code>(1 + 0.00416667)^60 = 1.2833587</code>.</li>
+          <li>القسط الشهري: <code>M = 1,000,000 × (0.00416667 × 1.2833587) / (1.2833587 - 1) = 18,871.23</code>.</li>
+          <li>إجمالي السداد: <code>18,871.23 × 60 = 1,132,274.02</code>، وإجمالي الفوائد = <code>132,274.02</code>.</li>
+        </ol>
+      </div>
+
+      <h2>طريقة استخدام الحاسبة</h2>
+      <p>أدخل مبلغ القرض، وأضف الدفعة الأولى إن وجدت، ثم حدد نسبة الفائدة السنوية ومدة السداد بالأشهر أو السنوات. تظهر النتائج والرسوم البيانية وجدول الاستهلاك الشهري فوراً، ويمكنك طباعتها بصيغة PDF.</p>
+
+      <h2>الأسئلة الشائعة حول حساب القروض</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>كيف يتم حساب القسط الشهري للقرض؟</summary><div class="faq-answer">يتم عبر تحويل نسبة الفائدة السنوية إلى شهرية وتطبيق معادلة القسط الثابت بحيث ينخفض رصيد القرض إلى الصفر في آخر شهر.</div></details>
+        <details class="faq-item"><summary>ماذا يحدث إذا كانت الفائدة 0%؟</summary><div class="faq-answer">في حالة التمويل بدون فوائد (0%) يُقسم أصل المبلغ مباشرة على عدد الأشهر، ويكون إجمالي الفوائد صفراً.</div></details>
+        <details class="faq-item"><summary>هل يمكنني سداد القرض مبكراً؟</summary><div class="faq-answer">نعم، تتيح معظم المؤسسات المالية السداد المبكر لإسقاط فوائد المدة المتبقية مقابل عمولة بسيطة قد تعادل أرباح 3 أشهر.</div></details>
+        <details class="faq-item"><summary>ما الفرق بين الفائدة المتناقصة والثابتة؟</summary><div class="faq-answer">تحسب هذه الحاسبة وفق المعدل المتناقص الفعلي (APR) الذي يُحسب على الرصيد المتبقي فقط شهرياً، وهو المعتمد دولياً.</div></details>
+        <details class="faq-item"><summary>كيف أقلل إجمالي الفوائد المدفوعة؟</summary><div class="faq-answer">عبر زيادة الدفعة الأولى أو تقليل سنوات السداد أو التفاوض على معدل فائدة سنوي أقل.</div></details>
+      </div>
+    </article>
+
+    <section class="related-section">
+      <h2 data-i18n="relatedTitle">حاسبات ذات صلة</h2>
+      <div class="related-grid">
+        <a href="car-loan-calculator.html" class="calc-card" data-related-slug="car-loan-calculator.html"><span class="calc-card-kicker">تمويل</span><span class="calc-card-title">حاسبة تمويل السيارات</span><span class="calc-card-desc">حساب قسط السيارة الشهري والدفعة الأولى.</span></a>
+        <a href="compound-interest-calculator.html" class="calc-card" data-related-slug="compound-interest-calculator.html"><span class="calc-card-kicker">ادخار</span><span class="calc-card-title">حاسبة الفائدة المركبة</span><span class="calc-card-desc">حساب نمو المدخرات والعوائد السنوية.</span></a>
+        <a href="salary-calculator.html" class="calc-card" data-related-slug="salary-calculator.html"><span class="calc-card-kicker">دخل</span><span class="calc-card-title">حاسبة الراتب الصافي</span><span class="calc-card-desc">احسب صافي دخلك الشهري بعد الاستقطاعات.</span></a>
+      </div>
+    </section>
+      </div>
+      <aside class="calc-sidebar" aria-label="Sidebar">
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-sidebar-footer" data-slot="sidebar-footer" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Google AdSense Here -->
+  <div class="ads-slot ads-mobile-sticky" data-slot="mobile-sticky-bottom" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span> <button type="button" class="ads-close-btn" aria-label="Close ad">×</button></div>
+
+  <footer id="site-footer" class="site-footer"><div class="container footer-inner"><a href="index.html" class="footer-brand-logo" aria-label="Hasiba - حاسبة"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" width="60" height="60" loading="lazy" /></a><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:contact@hasiba.online">contact@hasiba.online</a></nav><div class="footer-copy">© 2026 Hasiba (hasiba.online) — All rights reserved</div></div></footer>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/script.js"></script>
+  <script defer src="js/calculators.js"></script>
+</body>
+</html>

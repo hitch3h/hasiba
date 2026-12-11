@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حاسبة النسبة المئوية — 3 أوضاع للحساب الفوري | Hasiba - حاسبة</title>
+  <meta name="description" content="احسب النسبة المئوية من أي رقم، أو نسبة عدد من عدد آخر، أو نسبة الزيادة والنقصان مع خطوات الحل والرسم البياني." />
+  <link rel="canonical" href="https://hasiba.online/percentage-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasiba.online/percentage-calculator.html" />
+  <meta property="og:title" content="حاسبة النسبة المئوية | Hasiba - حاسبة" />
+  <meta property="og:description" content="حساب النسب المئوية والزيادة والنقصان بـ 3 أوضاع فورية." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <meta property="og:image:width" content="1254" />
+  <meta property="og:image:height" content="1254" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('hasiba_theme')==='dark')document.documentElement.classList.add('dark');var l=localStorage.getItem('hasiba_lang')||'en';document.documentElement.lang=l;document.documentElement.dir=(l==='ar'||l==='ur')?'rtl':'ltr';}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "حاسبة النسبة المئوية - Hasiba",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "كيف أحسب نسبة مئوية X% من مبلغ Y؟", "acceptedAnswer": { "@type": "Answer", "text": "تضرب المبلغ Y في النسبة X ثم تقسم الناتج على 100: (Y × X) / 100." } },
+          { "@type": "Question", "name": "كيف أعرف كم يمثل رقم X كنسبة مئوية من Y؟", "acceptedAnswer": { "@type": "Answer", "text": "تقسم الجزء X على الكل Y ثم تضرب في 100: (X / Y) × 100." } },
+          { "@type": "Question", "name": "كيف أحسب نسبة الزيادة أو الخصم بين سعرين؟", "acceptedAnswer": { "@type": "Answer", "text": "تطرح السعر القديم من الجديد وتقسم على السعر القديم ثم تضرب في 100: ((Y - X) / X) × 100." } },
+          { "@type": "Question", "name": "هل يمكن إدخال أرقام عشرية؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم، تدعم الحاسبة الأعداد الصحيحة والعشرية بدقة عالية." } },
+          { "@type": "Question", "name": "ماذا يعني ظهور إشارة سالبة في الوضع الثالث؟", "acceptedAnswer": { "@type": "Answer", "text": "الإشارة السالبة تعني أن القيمة الجديدة انخفضت عن القيمة القديمة بنسبة مئوية محددة (نقصان/خصم)." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-calc-id="percentage-calculator" data-calc-slug="percentage-calculator.html">
+  <header id="site-header" class="site-header"><div class="container header-inner"><a href="index.html" class="brand-link" dir="ltr"><span class="brand-logo-wrap"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" class="brand-logo-img" width="34" height="34" /></span><span class="brand-text"><span class="brand-text-desktop">Hasiba - </span><span>حاسبة</span></span></a><nav class="footer-links" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container">
+    <!-- Google AdSense Here -->
+    <div class="ads-slot ads-header-banner" data-slot="header-banner" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <div class="page-with-sidebar">
+      <div class="calc-main-col">
+    <nav class="breadcrumbs"><a href="index.html" data-i18n="home">Home</a><span>/</span><span data-calc-breadcrumb>Percentage Calculator</span></nav>
+
+    <div class="page-hero-head">
+      <h1 id="calc-h1">حاسبة النسبة المئوية — حساب النسب والزيادة والنقصان</h1>
+      <p id="calc-subtitle" class="page-subtitle">ثلاثة أوضاع متكاملة لحساب نسبة من رقم، النسبة المئوية بين عددين، ونسبة التغير (الزيادة أو الخصم) مع عرض خطوات المعادلة.</p>
+    </div>
+
+    <section class="calc-workspace">
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="inputsTitle">بيانات الحساب</h2>
+        <div class="tabs-bar" role="tablist">
+          <button type="button" class="tab-btn active" data-pct-mode="1" data-lbl="pctTab1">What is X% of Y?</button>
+          <button type="button" class="tab-btn" data-pct-mode="2" data-lbl="pctTab2">X is what % of Y?</button>
+          <button type="button" class="tab-btn" data-pct-mode="3" data-lbl="pctTab3">% Change from X to Y</button>
+        </div>
+        <div class="form-grid">
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label id="pct-lbl-x" class="field-label" for="pct-x" data-lbl="pctLblX1">Percentage (X%)</label>
+              <input id="pct-x" type="number" class="form-input" value="20" step="any" />
+            </div>
+            <div class="field-group">
+              <label id="pct-lbl-y" class="field-label" for="pct-y" data-lbl="pctLblY1">Of Value (Y)</label>
+              <input id="pct-y" type="number" class="form-input" value="500" step="any" />
+            </div>
+          </div>
+          <div id="calc-error" class="error-banner" role="alert"></div>
+          <div class="btn-row">
+            <button id="calc-btn" type="button" class="btn btn-primary" data-i18n="calculate">Calculate</button>
+            <button id="reset-btn" type="button" class="btn btn-secondary" data-i18n="reset">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="resultsTitle">النتائج الفورية</h2>
+        <div class="result-hero">
+          <div id="res-pct-tag" class="result-hero-label" data-lbl="pctResultLbl">Result</div>
+          <div id="res-pct" class="result-hero-value">—</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-label" data-lbl="pctStepsLbl">Formula &amp; Step-by-Step Breakdown</div>
+          <div id="res-pct-steps" class="metric-value" style="font-family:var(--font-mono);direction:ltr;text-align:left;font-size:0.98rem;">—</div>
+        </div>
+        <div class="action-bar">
+          <button type="button" class="action-btn" data-action="copy" data-i18n="copyResult">Copy Result</button>
+          <button type="button" class="action-btn" data-action="share" data-i18n="share">Share</button>
+          <button type="button" class="action-btn" data-action="print" data-i18n="printPdf">Print / PDF</button>
+        </div>
+      </div>
+    </section>
+
+        <!-- Google AdSense Here -->
+    <div class="ads-slot ads-in-calculator" data-slot="in-calculator" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <section class="chart-section">
+      <div class="chart-wrap">
+        <h3 class="chart-title" data-lbl="pctChartTitle">Visual Comparison of Inputs &amp; Result</h3>
+        <canvas id="chart-pct" class="chart-canvas"></canvas>
+      </div>
+    </section>
+
+    <article class="seo-article">
+      <h2>ما هي النسبة المئوية وأهم استخداماتها؟</h2>
+      <p>النسبة المئوية هي طريقة للتعبير عن عدد على شكل كسر من 100 (ويرمز لها بالرمز %)، وتُستخدم يومياً في حساب الخصومات التجارية، الضرائب، نسب النجاح، الأرباح المالية، ومقارنة الأسعار.</p>
+
+      <h2>القوانين الثلاثة للنسبة المئوية</h2>
+      <div class="formula-block">Mode 1 (X% of Y): Result = (Y × X) / 100
+Mode 2 (X is what % of Y): Result = (X / Y) × 100
+Mode 3 (% Change from X to Y): Result = ((Y - X) / X) × 100</div>
+
+            <!-- Google AdSense Here -->
+      <div class="ads-slot ads-in-article" data-slot="in-article" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+      <h2>ثلاثة أمثلة تطبيقية بالأرقام</h2>
+      <div class="example-box">
+        <ol>
+          <li><strong>الوضع الأول (كم 20% من 500؟):</strong> <code>500 × 20 / 100 = 100</code>.</li>
+          <li><strong>الوضع الثاني (75 كم % من 300؟):</strong> <code>(75 / 300) × 100 = 25%</code>.</li>
+          <li><strong>الوضع الثالث (تغير السعر من 200 إلى 250):</strong> <code>((250 - 200) / 200) × 100 = +25%</code> (نسبة زيادة).</li>
+        </ol>
+      </div>
+
+      <h2>طريقة استخدام الحاسبة</h2>
+      <p>اختر التبويب المناسب لنوع الحساب الذي تريده، ثم أدخل الرقمين X وY لتظهر النتيجة مع خطوات التعويض الرياضي فوراً.</p>
+
+      <h2>الأسئلة الشائعة حول النسبة المئوية</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>كيف أحسب خصم 30% على منتج سعره 400؟</summary><div class="faq-answer">في الوضع الأول احسب 30% من 400 = 120 (قيمة الخصم)، فيكون السعر بعد الخصم 400 - 120 = 280.</div></details>
+        <details class="faq-item"><summary>كيف أحسب النسبة المئوية للدرجات الدراسية؟</summary><div class="faq-answer">استخدم الوضع الثاني: أدخل مجموع درجاتك في X والمجموع الكلي في Y.</div></details>
+        <details class="faq-item"><summary>لماذا يمنع القسمة على صفر في الوضعين الثاني والثالث؟</summary><div class="faq-answer">رياضياً لا يمكن القسمة على صفر، لذا تعرض الحاسبة رسالة تنبيه لطيفة إذا كان المقام صفراً.</div></details>
+        <details class="faq-item"><summary>كيف أعرف نسبة التضخم أو زيادة الراتب؟</summary><div class="faq-answer">في الوضع الثالث أدخل الراتب القديم في X والراتب الجديد في Y لتظهر نسبة الزيادة المئوية فوراً.</div></details>
+        <details class="faq-item"><summary>هل تدعم الحاسبة الطباعة والنسخ؟</summary><div class="faq-answer">نعم، عبر أزرار النسخ والمشاركة والطباعة أسفل النتيجة.</div></details>
+      </div>
+    </article>
+
+    <section class="related-section">
+      <h2 data-i18n="relatedTitle">حاسبات ذات صلة</h2>
+      <div class="related-grid">
+        <a href="bac-calculator.html" class="calc-card" data-related-slug="bac-calculator.html"><span class="calc-card-kicker">تعليم</span><span class="calc-card-title">حاسبة معدل البكالوريا</span><span class="calc-card-desc">حساب المعدل الموزون من 20.</span></a>
+        <a href="salary-calculator.html" class="calc-card" data-related-slug="salary-calculator.html"><span class="calc-card-kicker">رواتب</span><span class="calc-card-title">حاسبة الراتب الصافي</span><span class="calc-card-desc">حساب الضرائب والاستقطاعات كنسب مئوية.</span></a>
+        <a href="compound-interest-calculator.html" class="calc-card" data-related-slug="compound-interest-calculator.html"><span class="calc-card-kicker">استثمار</span><span class="calc-card-title">حاسبة الفائدة المركبة</span><span class="calc-card-desc">حساب نمو الاستثمار السنوي.</span></a>
+      </div>
+    </section>
+      </div>
+      <aside class="calc-sidebar" aria-label="Sidebar">
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-sidebar-footer" data-slot="sidebar-footer" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Google AdSense Here -->
+  <div class="ads-slot ads-mobile-sticky" data-slot="mobile-sticky-bottom" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span> <button type="button" class="ads-close-btn" aria-label="Close ad">×</button></div>
+
+  <footer id="site-footer" class="site-footer"><div class="container footer-inner"><a href="index.html" class="footer-brand-logo" aria-label="Hasiba - حاسبة"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" width="60" height="60" loading="lazy" /></a><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:contact@hasiba.online">contact@hasiba.online</a></nav><div class="footer-copy">© 2026 Hasiba (hasiba.online) — All rights reserved</div></div></footer>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/script.js"></script>
+  <script defer src="js/calculators.js"></script>
+</body>
+</html>

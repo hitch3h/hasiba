@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حاسبة الفائدة المركبة والادخار — نمو الاستثمار السنوي | Hasiba - حاسبة</title>
+  <meta name="description" content="احسب نمو استثماراتك ومدخراتك عبر الفائدة المركبة مع الإيداع الشهري، ورسم بياني سنوي وجدول تفصيلي لكل سنة." />
+  <link rel="canonical" href="https://hasiba.online/compound-interest-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasiba.online/compound-interest-calculator.html" />
+  <meta property="og:title" content="حاسبة الفائدة المركبة | Hasiba - حاسبة" />
+  <meta property="og:description" content="حساب العائد المركب مع الإضافات الشهرية والرسم البياني." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <meta property="og:image:width" content="1254" />
+  <meta property="og:image:height" content="1254" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('hasiba_theme')==='dark')document.documentElement.classList.add('dark');var l=localStorage.getItem('hasiba_lang')||'en';document.documentElement.lang=l;document.documentElement.dir=(l==='ar'||l==='ur')?'rtl':'ltr';}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "حاسبة الفائدة المركبة - Hasiba",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "ما الفرق بين الفائدة البسيطة والمركبة؟", "acceptedAnswer": { "@type": "Answer", "text": "الفائدة البسيطة تُحسب على رأس المال الأصلي فقط، أما المركبة فتُحسب على رأس المال مضافاً إليه الأرباح المتراكمة في الفترات السابقة." } },
+          { "@type": "Question", "name": "كيف يؤثر الإيداع الشهري على النتيجة؟", "acceptedAnswer": { "@type": "Answer", "text": "الاستمرار في إيداع مبلغ شهري منتظم يضاعف قوة التراكم بشكل كبير على المدى الطويل." } },
+          { "@type": "Question", "name": "ما هي معادلة الفائدة المركبة الشهرية؟", "acceptedAnswer": { "@type": "Answer", "text": "FV = P(1+r)^n + PMT × [((1+r)^n - 1)/r] × (1+r) حيث r هو العائد الشهري و n عدد الأشهر." } },
+          { "@type": "Question", "name": "هل يمكن حساب العوائد في حال كان العائد 0%؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم، في حال كان العائد 0% تحسب الحاسبة مجموع المبلغ الأولي زائداً الإيداعات الشهرية دون أي أخطاء." } },
+          { "@type": "Question", "name": "هل تناسب الحاسبة صناديق الاستثمار الشرعية؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم، يمكن اعتبار نسبة العائد السنوي عائد أرباح سنوية متوقع لإعادة استثمار الأرباح." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-calc-id="compound-interest-calculator" data-calc-slug="compound-interest-calculator.html">
+  <header id="site-header" class="site-header"><div class="container header-inner"><a href="index.html" class="brand-link" dir="ltr"><span class="brand-logo-wrap"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" class="brand-logo-img" width="34" height="34" /></span><span class="brand-text"><span class="brand-text-desktop">Hasiba - </span><span>حاسبة</span></span></a><nav class="footer-links" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container">
+    <!-- Google AdSense Here -->
+    <div class="ads-slot ads-header-banner" data-slot="header-banner" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <div class="page-with-sidebar">
+      <div class="calc-main-col">
+    <nav class="breadcrumbs"><a href="index.html" data-i18n="home">Home</a><span>/</span><span data-calc-breadcrumb>Compound Interest Calculator</span></nav>
+
+    <div class="page-hero-head">
+      <h1 id="calc-h1">حاسبة الفائدة المركبة — حساب نمو الادخار والاستثمار</h1>
+      <p id="calc-subtitle" class="page-subtitle">اكتشف القيمة المستقبلية لمدخراتك مع الإيداعات الشهرية المنتظمة ومخطط النمو السنوي وجدول العوائد.</p>
+    </div>
+
+    <section class="calc-workspace">
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="inputsTitle">بيانات الحساب</h2>
+        <div class="form-grid">
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="ci-initial"><span data-lbl="ciInitial">Initial Deposit</span><span class="input-addon" data-currency-badge>USD</span></label>
+              <input id="ci-initial" type="number" class="form-input" value="100000" min="0" step="any" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="ci-monthly"><span data-lbl="ciMonthly">Monthly Contribution</span><span class="input-addon" data-currency-badge>USD</span></label>
+              <input id="ci-monthly" type="number" class="form-input" value="10000" min="0" step="any" />
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="ci-rate" data-lbl="ciRate">Annual Return Rate (%)</label>
+              <input id="ci-rate" type="number" class="form-input" value="5" min="0" max="100" step="0.1" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="ci-years" data-lbl="ciYears">Investment Years</label>
+              <input id="ci-years" type="number" class="form-input" value="10" min="1" max="100" step="1" />
+            </div>
+          </div>
+          <div id="calc-error" class="error-banner" role="alert"></div>
+          <div class="btn-row">
+            <button id="calc-btn" type="button" class="btn btn-primary" data-i18n="calculate">احسب الآن</button>
+            <button id="reset-btn" type="button" class="btn btn-secondary" data-i18n="reset">إعادة ضبط</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="resultsTitle">النتائج الفورية</h2>
+        <div class="result-hero">
+          <div class="result-hero-label" data-lbl="ciHero">Projected Final Balance</div>
+          <div id="res-final" class="result-hero-value">—</div>
+        </div>
+        <div class="metrics-grid">
+          <div class="metric-box"><div class="metric-label" data-lbl="ciContrib">Total Contributions</div><div id="res-contrib" class="metric-value">—</div></div>
+          <div class="metric-box"><div class="metric-label" data-lbl="ciInterest">Total Compound Interest</div><div id="res-interest" class="metric-value">—</div></div>
+        </div>
+        <div class="action-bar">
+          <button type="button" class="action-btn" data-action="copy" data-i18n="copyResult">Copy Result</button>
+          <button type="button" class="action-btn" data-action="share" data-i18n="share">Share</button>
+          <button type="button" class="action-btn" data-action="print" data-i18n="printPdf">Print / PDF</button>
+        </div>
+      </div>
+    </section>
+
+        <!-- Google AdSense Here -->
+    <div class="ads-slot ads-in-calculator" data-slot="in-calculator" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <section class="chart-section">
+      <div class="chart-wrap">
+        <h3 class="chart-title" data-lbl="ciChartTitle">Year-by-Year Compound Growth Curve</h3>
+        <canvas id="chart-ci" class="chart-canvas"></canvas>
+      </div>
+    </section>
+
+    <section class="table-section">
+      <h2 class="panel-title" data-lbl="ciTableTitle">Annual Investment Growth Schedule</h2>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead><tr><th data-lbl="colYear">Year</th><th data-lbl="ciContrib">Total Contributions</th><th data-lbl="ciInterest">Total Compound Interest</th><th data-lbl="colEndBalance">Ending Balance</th></tr></thead>
+          <tbody id="ci-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <article class="seo-article">
+      <h2>ما هي الفائدة المركبة (العائد التراكمي)؟</h2>
+      <p>الفائدة المركبة هي إعادة استثمار العوائد المتحققة بحيث تولّد أرباحاً جديدة في الفترات اللاحقة، مما يجعل منحنى نمو الثروة يتسارع سنة بعد أخرى.</p>
+
+      <h2>معادلة الفائدة المركبة مع الإيداع الشهري</h2>
+      <div class="formula-block">r = Annual Rate / 12 / 100
+n = Years × 12
+FV = Initial × (1 + r)^n + Monthly × [ ((1 + r)^n - 1) / r ] × (1 + r)</div>
+
+            <!-- Google AdSense Here -->
+      <div class="ads-slot ads-in-article" data-slot="in-article" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+      <h2>مثال تطبيقي بالأرقام خطوة بخطوة</h2>
+      <div class="example-box">
+        <p><strong>المعطيات:</strong> مبلغ أولي 100,000 + إيداع شهري 10,000، عائد سنوي 5%، المدة 10 سنوات (120 شهراً).</p>
+        <ol>
+          <li>العائد الشهري <code>r = 5 / 12 / 100 = 0.00416667</code>، وعدد الأشهر <code>n = 120</code>.</li>
+          <li>نمو المبلغ الأولي: <code>100,000 × (1.00416667)^120 = 164,700.95</code>.</li>
+          <li>نمو الإيداعات الشهرية: <code>1,559,292.89</code>.</li>
+          <li>المجموع النهائي = <strong>1,723,993.84</strong> (منها إيداعات 1,300,000 وعوائد 423,993.84).</li>
+        </ol>
+      </div>
+
+      <h2>طريقة استخدام الحاسبة</h2>
+      <p>أدخل رأس المال الابتدائي، ثم المبلغ الذي تستطيع ادخاره شهرياً، ومعدل العائد السنوي وعدد السنوات لمشاهدة الرسم البياني والجدول السنوي.</p>
+
+      <h2>الأسئلة الشائعة حول الفائدة المركبة</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>ما هي قاعدة 72 لمضاعفة رأس المال؟</summary><div class="faq-answer">بقسمة الرقم 72 على نسبة العائد السنوي تعرف عدد السنوات التقريبية اللازمة لمضاعفة المبلغ الأولي.</div></details>
+        <details class="faq-item"><summary>هل تبدأ الإيداعات الشهرية من بداية الشهر؟</summary><div class="faq-answer">نعم، تفترض المعادلة الإيداع في بداية كل شهر (× (1 + r)) كما هو متبع في خطط الادخار المنتظمة.</div></details>
+        <details class="faq-item"><summary>ما أثر زيادة مدة الاستثمار 5 سنوات إضافية؟</summary><div class="faq-answer">في السنوات الأخيرة تصبح الأرباح السنوية أكبر من الإيداعات الشهرية نفسها بفضل التراكم الأسّي.</div></details>
+        <details class="faq-item"><summary>هل يمكن إدخال مبلغ أولي يساوي صفراً؟</summary><div class="faq-answer">نعم، يمكنك البدء من الصفر والاعتماد فقط على الادخار الشهري المنتظم.</div></details>
+        <details class="faq-item"><summary>هل الأرقام تشمل التضخم؟</summary><div class="faq-answer">للحصول على القيمة الحقيقية بعد التضخم، اطرح معدل التضخم المتوقع من معدل العائد السنوي قبل الإدخال.</div></details>
+      </div>
+    </article>
+
+    <section class="related-section">
+      <h2 data-i18n="relatedTitle">حاسبات ذات صلة</h2>
+      <div class="related-grid">
+        <a href="loan-calculator.html" class="calc-card" data-related-slug="loan-calculator.html"><span class="calc-card-kicker">تمويل</span><span class="calc-card-title">حاسبة القروض</span><span class="calc-card-desc">احسب القسط الشهري وإجمالي الفوائد.</span></a>
+        <a href="retirement-calculator.html" class="calc-card" data-related-slug="retirement-calculator.html"><span class="calc-card-kicker">تقاعد</span><span class="calc-card-title">حاسبة التقاعد</span><span class="calc-card-desc">تقدير المعاش ومكافأة نهاية الخدمة.</span></a>
+        <a href="zakat-calculator.html" class="calc-card" data-related-slug="zakat-calculator.html"><span class="calc-card-kicker">زكاة</span><span class="calc-card-title">حاسبة الزكاة الشرعية</span><span class="calc-card-desc">احسب زكاة مدخراتك السنوية.</span></a>
+      </div>
+    </section>
+      </div>
+      <aside class="calc-sidebar" aria-label="Sidebar">
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-sidebar-footer" data-slot="sidebar-footer" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Google AdSense Here -->
+  <div class="ads-slot ads-mobile-sticky" data-slot="mobile-sticky-bottom" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span> <button type="button" class="ads-close-btn" aria-label="Close ad">×</button></div>
+
+  <footer id="site-footer" class="site-footer"><div class="container footer-inner"><a href="index.html" class="footer-brand-logo" aria-label="Hasiba - حاسبة"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" width="60" height="60" loading="lazy" /></a><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:contact@hasiba.online">contact@hasiba.online</a></nav><div class="footer-copy">© 2026 Hasiba (hasiba.online) — All rights reserved</div></div></footer>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/script.js"></script>
+  <script defer src="js/calculators.js"></script>
+</body>
+</html>

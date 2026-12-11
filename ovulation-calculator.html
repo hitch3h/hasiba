@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ovulation &amp; Fertile Window Calculator — حاسبة التبويض وأيام الخصوبة | Hasiba - حاسبة</title>
+  <meta name="description" content="Estimate your ovulation date, 5-day fertile window, and next period with an interactive cycle calendar view. Includes link to our pregnancy due date calculator." />
+  <link rel="canonical" href="https://hasiba.online/ovulation-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasiba.online/ovulation-calculator.html" />
+  <meta property="og:title" content="Ovulation &amp; Fertile Window Calculator | Hasiba - حاسبة" />
+  <meta property="og:description" content="Calculate ovulation day, 5-day fertile window, next period date, and view an interactive monthly calendar." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <meta property="og:image:width" content="1254" />
+  <meta property="og:image:height" content="1254" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('hasiba_theme')==='dark')document.documentElement.classList.add('dark');var l=localStorage.getItem('hasiba_lang')||'en';document.documentElement.lang=l;document.documentElement.dir=(l==='ar'||l==='ur')?'rtl':'ltr';}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Ovulation & Fertile Window Calculator - Hasiba",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "How is the ovulation date calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Ovulation typically occurs about 14 days before your next menstrual period. For a 28-day cycle, ovulation is estimated on day 14 (Next Period − 14 days)." } },
+          { "@type": "Question", "name": "What is the 5-day fertile window?", "acceptedAnswer": { "@type": "Answer", "text": "The fertile window spans the 4 days leading up to ovulation plus the day of ovulation itself (5 days total), reflecting sperm survival and egg viability." } },
+          { "@type": "Question", "name": "What cycle lengths does this calculator support?", "acceptedAnswer": { "@type": "Answer", "text": "You can select any regular cycle length between 21 and 35 days, with 28 days as the default." } },
+          { "@type": "Question", "name": "Is an ovulation calculator reliable for contraception?", "acceptedAnswer": { "@type": "Answer", "text": "No. Cycle lengths fluctuate naturally, so this tool provides an educational estimate only. Always consult a qualified doctor for medical or family-planning advice." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-calc-id="ovulation-calculator" data-calc-slug="ovulation-calculator.html">
+  <header id="site-header" class="site-header"><div class="container header-inner"><a href="index.html" class="brand-link" dir="ltr"><span class="brand-logo-wrap"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" class="brand-logo-img" width="34" height="34" /></span><span class="brand-text"><span class="brand-text-desktop">Hasiba - </span><span>حاسبة</span></span></a><nav class="footer-links" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container">
+    <!-- Google AdSense Here -->
+    <div class="ads-slot ads-header-banner" data-slot="header-banner" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <div class="page-with-sidebar">
+      <div class="calc-main-col">
+        <nav class="breadcrumbs"><a href="index.html" data-i18n="home">Home</a><span>/</span><span data-calc-breadcrumb>Ovulation &amp; Fertile Window Calculator</span></nav>
+
+        <div class="page-hero-head">
+          <h1 id="calc-h1">حاسبة التبويض وأيام الخصوبة</h1>
+          <p id="calc-subtitle" class="page-subtitle">تحديد يوم التبويض وفترة الخصوبة (5 أيام) وموعد الدورة القادمة مع تقويم مرئي.</p>
+        </div>
+
+        <section class="calc-workspace">
+          <div class="panel">
+            <h2 class="panel-title" data-i18n="inputsTitle">Calculation Inputs</h2>
+            <div class="form-grid">
+              <div class="field-group">
+                <label class="field-label" for="ov-lmp" data-lbl="ovLmpLbl">First Day of Last Period</label>
+                <input id="ov-lmp" type="date" class="form-input" required />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="ov-cycle" data-lbl="ovCycleLbl">Cycle Length (21–35 days)</label>
+                <input id="ov-cycle" type="number" class="form-input" value="28" min="21" max="35" step="1" required />
+              </div>
+              <div id="calc-error" class="error-banner" role="alert"></div>
+              <div class="btn-row">
+                <button id="calc-btn" type="button" class="btn btn-primary" data-i18n="calculate">Calculate</button>
+                <button id="reset-btn" type="button" class="btn btn-secondary" data-i18n="reset">Reset</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2 class="panel-title" data-i18n="resultsTitle">Instant Results</h2>
+            <div class="result-hero">
+              <div class="result-hero-label" data-lbl="ovHeroLbl">Estimated Ovulation Date</div>
+              <div id="res-ov-date" class="result-hero-value" style="font-size:clamp(1.25rem,2.5vw,1.7rem);">—</div>
+            </div>
+            <div class="metrics-grid">
+              <div class="metric-box"><div class="metric-label" data-lbl="ovFertileLbl">Fertile Window (5 Days)</div><div id="res-ov-fertile" class="metric-value">—</div></div>
+              <div class="metric-box"><div class="metric-label" data-lbl="ovNextPeriodLbl">Next Period Date</div><div id="res-ov-next" class="metric-value">—</div></div>
+              <div class="metric-box"><div class="metric-label" data-lbl="ovCycleDayLbl">Ovulation Cycle Day</div><div id="res-ov-day" class="metric-value">—</div></div>
+            </div>
+            <div style="margin-top:12px;">
+              <a href="pregnancy-calculator.html" class="btn btn-secondary" style="width:100%;justify-content:center;" data-lbl="ovPregLinkBtn">Open Pregnancy &amp; Due Date Calculator →</a>
+            </div>
+            <div class="notice-box" data-lbl="ovDisclaimer">Estimate only — not intended as contraception or medical advice. Please consult a doctor or healthcare professional.</div>
+            <div class="action-bar">
+              <button type="button" class="action-btn" data-action="copy" data-i18n="copyResult">Copy Result</button>
+              <button type="button" class="action-btn" data-action="share" data-i18n="share">Share</button>
+              <button type="button" class="action-btn" data-action="print" data-i18n="printPdf">Print / PDF</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-in-calculator" data-slot="in-calculator" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+        <section class="table-section">
+          <h2 class="panel-title" data-lbl="ovCalendarTitle">Ovulation &amp; Cycle Calendar View</h2>
+          <div class="ov-cal-header">
+            <div id="ov-cal-month-title" class="ov-cal-title">—</div>
+            <div class="ov-cal-nav">
+              <button id="ov-cal-prev" type="button" class="btn btn-secondary btn-sm" data-lbl="ovPrevMonth">Prev</button>
+              <button id="ov-cal-next" type="button" class="btn btn-secondary btn-sm" data-lbl="ovNextMonth">Next</button>
+            </div>
+          </div>
+          <div id="ov-calendar-grid" class="ov-calendar-grid"></div>
+          <div class="ov-legend">
+            <span class="ov-legend-item"><span class="ov-legend-swatch is-period"></span><span data-lbl="ovLegendPeriod">P Period Days</span></span>
+            <span class="ov-legend-item"><span class="ov-legend-swatch is-fertile"></span><span data-lbl="ovLegendFertile">F Fertile Window (5 Days)</span></span>
+            <span class="ov-legend-item"><span class="ov-legend-swatch is-ovulation"></span><span data-lbl="ovLegendPeak">★ Ovulation Day</span></span>
+            <span class="ov-legend-item"><span class="ov-legend-swatch is-next-period"></span><span data-lbl="ovLegendNext">● Next Period</span></span>
+          </div>
+        </section>
+
+        <article class="seo-article">
+          <h2>How Ovulation and the 5-Day Fertile Window Work</h2>
+          <p>Ovulation is the phase of the menstrual cycle when a mature egg is released from the ovary. Because the luteal phase (the time between ovulation and the next period) is relatively consistent at around <strong>14 days</strong>, subtracting 14 days from the end of your cycle estimates your ovulation day.</p>
+          <p>The <strong>5-day fertile window</strong> spans the four days prior to ovulation plus ovulation day itself, reflecting the window during which conception is statistically most likely.</p>
+
+          <div class="formula-block">Next Period Date = Last Period Start + Cycle Length (21 to 35 days)
+Estimated Ovulation Date = Last Period Start + (Cycle Length − 14) days
+5-Day Fertile Window = [Ovulation Date − 4 days] to [Ovulation Date]</div>
+
+          <!-- Google AdSense Here -->
+          <div class="ads-slot ads-in-article" data-slot="in-article" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+          <h2>Worked Example (28-Day Cycle)</h2>
+          <div class="example-box">
+            <p><strong>Inputs:</strong> First day of last period = <code>March 1</code>, Cycle length = <code>28 days</code>.</p>
+            <ol>
+              <li>Ovulation Day = Day <code>28 − 14 = 14</code> → <code>March 15</code>.</li>
+              <li>5-Day Fertile Window = <code>March 11 – March 15</code>.</li>
+              <li>Next Expected Period = <code>March 29</code>.</li>
+            </ol>
+            <p>If your cycle is <code>32 days</code> instead of 28, ovulation shifts forward to Day <code>18</code> (<code>March 19</code>).</p>
+            <p><em>Medical Disclaimer:</em> This tool provides an estimate only based on average cycle math and cannot substitute for medical guidance. Always consult a doctor for fertility, cycle irregularities, or contraception.</p>
+          </div>
+
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item"><summary>What if my cycle is shorter or longer than 28 days?</summary><div class="faq-answer">Adjust the Cycle Length input anywhere between 21 and 35 days. Our calculator shifts the ovulation date, 5-day fertile window, next period, and monthly calendar highlights automatically.</div></details>
+            <details class="faq-item"><summary>Why is the fertile window 5 days long?</summary><div class="faq-answer">Sperm can survive inside the reproductive tract for several days before ovulation, while the released egg remains viable for roughly 12–24 hours—making the 4 days before ovulation plus ovulation day itself the primary fertile window.</div></details>
+            <details class="faq-item"><summary>How do I calculate my due date if pregnancy occurs?</summary><div class="faq-answer">Use the button above or visit our <a href="pregnancy-calculator.html">Pregnancy &amp; Due Date Calculator</a> to track your estimated delivery date, current week, and trimester.</div></details>
+          </div>
+        </article>
+
+        <section class="related-section">
+          <h2 data-i18n="relatedTitle">Related Calculators</h2>
+          <div class="related-grid">
+            <a href="pregnancy-calculator.html" class="calc-card" data-related-slug="pregnancy-calculator.html"><span class="calc-card-kicker">Pregnancy</span><span class="calc-card-title">Pregnancy Calculator</span><span class="calc-card-desc">Estimate due date, gestational week, and baby size.</span></a>
+            <a href="bmi-calculator.html" class="calc-card" data-related-slug="bmi-calculator.html"><span class="calc-card-kicker">Body Mass</span><span class="calc-card-title">BMI Calculator</span><span class="calc-card-desc">Check Body Mass Index and healthy weight range.</span></a>
+            <a href="age-calculator.html" class="calc-card" data-related-slug="age-calculator.html"><span class="calc-card-kicker">Age &amp; Dates</span><span class="calc-card-title">Age Calculator</span><span class="calc-card-desc">Calculate exact age and next birthday countdown.</span></a>
+          </div>
+        </section>
+      </div>
+      <aside class="calc-sidebar" aria-label="Sidebar">
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-sidebar-footer" data-slot="sidebar-footer" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Google AdSense Here -->
+  <div class="ads-slot ads-mobile-sticky" data-slot="mobile-sticky-bottom" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span> <button type="button" class="ads-close-btn" aria-label="Close ad">×</button></div>
+
+  <footer id="site-footer" class="site-footer"><div class="container footer-inner"><a href="index.html" class="footer-brand-logo" aria-label="Hasiba - حاسبة"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" width="60" height="60" loading="lazy" /></a><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:contact@hasiba.online">contact@hasiba.online</a></nav><div class="footer-copy">© 2026 Hasiba (hasiba.online) — All rights reserved</div></div></footer>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/script.js"></script>
+  <script defer src="js/calculators.js"></script>
+</body>
+</html>

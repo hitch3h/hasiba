@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حاسبة الراتب الصافي — حساب الضرائب والتأمينات والبدلات | Hasiba - حاسبة</title>
+  <meta name="description" content="احسب الراتب الصافي الشهري والسنوي بعد خصم ضريبة الدخل والتأمينات الاجتماعية والاستقطاعات وإضافة المكافآت." />
+  <link rel="canonical" href="https://hasiba.online/salary-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasiba.online/salary-calculator.html" />
+  <meta property="og:title" content="حاسبة الراتب الصافي | Hasiba - حاسبة" />
+  <meta property="og:description" content="تفصيل الراتب الإجمالي مقابل الراتب الصافي مع رسم بياني." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <meta property="og:image:width" content="1254" />
+  <meta property="og:image:height" content="1254" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('hasiba_theme')==='dark')document.documentElement.classList.add('dark');var l=localStorage.getItem('hasiba_lang')||'en';document.documentElement.lang=l;document.documentElement.dir=(l==='ar'||l==='ur')?'rtl':'ltr';}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "حاسبة الراتب الصافي - Hasiba",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "ما الفرق بين الراتب الإجمالي والراتب الصافي؟", "acceptedAnswer": { "@type": "Answer", "text": "الراتب الإجمالي (Gross) هو الأجر المتفق عليه قبل أي خصومات، أما الراتب الصافي (Net) فهو المبلغ الفعلي المستلم في الحساب البنكي بعد خصم الضرائب والتأمينات وإضافة الحوافز." } },
+          { "@type": "Question", "name": "كيف تُحسب استقطاعات الضرائب والتأمينات؟", "acceptedAnswer": { "@type": "Answer", "text": "تُضرب نسبة الضريبة ونسبة التأمين في الراتب الإجمالي ثم تُطرح من الإجمالي." } },
+          { "@type": "Question", "name": "هل المكافآت تُضاف إلى الصافي الشهري؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم، في الحاسبة تُضاف المكافآت أو البدلات مباشرة إلى صافي الراتب الشهري." } },
+          { "@type": "Question", "name": "كيف يُحسب الراتب السنوي الصافي؟", "acceptedAnswer": { "@type": "Answer", "text": "يُضرب صافي الراتب الشهري في 12 شهراً." } },
+          { "@type": "Question", "name": "هل تدعم الحاسبة مختلف العملات العربية والأجنبية؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم، اختر عملة راتبك من أعلى الصفحة لتتحدث جميع الأرقام تلقائياً." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-calc-id="salary-calculator" data-calc-slug="salary-calculator.html">
+  <header id="site-header" class="site-header"><div class="container header-inner"><a href="index.html" class="brand-link" dir="ltr"><span class="brand-logo-wrap"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" class="brand-logo-img" width="34" height="34" /></span><span class="brand-text"><span class="brand-text-desktop">Hasiba - </span><span>حاسبة</span></span></a><nav class="footer-links" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container">
+    <!-- Google AdSense Here -->
+    <div class="ads-slot ads-header-banner" data-slot="header-banner" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <div class="page-with-sidebar">
+      <div class="calc-main-col">
+    <nav class="breadcrumbs"><a href="index.html" data-i18n="home">Home</a><span>/</span><span data-calc-breadcrumb>Net Salary Calculator</span></nav>
+
+    <div class="page-hero-head">
+      <h1 id="calc-h1">حاسبة الراتب الصافي — حساب الدخل الشهري والسنوي</h1>
+      <p id="calc-subtitle" class="page-subtitle">احسب صافي راتبك المستلم شهرياً وسنوياً بعد خصم الضرائب والتأمينات الاجتماعية والاستقطاعات الأخرى مع إضافة المكافآت.</p>
+    </div>
+
+    <section class="calc-workspace">
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="inputsTitle">بيانات الحساب</h2>
+        <div class="form-grid">
+          <div class="field-group">
+            <label class="field-label" for="sal-country" data-lbl="salCountry">Country Preset / Editable Rates</label>
+            <select id="sal-country" class="form-select">
+              <option value="custom" selected data-lbl="salOptCustom">Other / Custom (Editable Rates)</option>
+              <option value="algeria" data-lbl="salOptDz">Algeria (est. IRG 15% / CNAS 9%)</option>
+              <option value="saudi" data-lbl="salOptSa">Saudi Arabia (est. Tax 0% / GOSI 9.75%)</option>
+              <option value="egypt" data-lbl="salOptEg">Egypt (est. Tax 10% / Insurance 11%)</option>
+              <option value="morocco" data-lbl="salOptMa">Morocco (est. IR 15% / CNSS 6.74%)</option>
+              <option value="uae" data-lbl="salOptAe">UAE (est. Tax 0% / Pension 5%)</option>
+              <option value="global" data-lbl="salOptGlobal">USA / Europe Example (est. Tax 20% / FICA 7.65%)</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="sal-gross"><span data-lbl="salGross">Gross Monthly Salary</span><span class="input-addon" data-currency-badge>USD</span></label>
+            <input id="sal-gross" type="number" class="form-input" value="12000" min="1" step="any" placeholder="e.g. 4000 USD / 12000 SAR / 80000 DZD" />
+          </div>
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="sal-tax" data-lbl="salTaxPct">Income Tax % (editable)</label>
+              <input id="sal-tax" type="number" class="form-input" value="10" min="0" max="100" step="0.1" placeholder="e.g. 0, 10, 20" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="sal-ins" data-lbl="salInsPct">Social Insurance % (editable)</label>
+              <input id="sal-ins" type="number" class="form-input" value="9" min="0" max="100" step="0.05" placeholder="e.g. 5, 9, 9.75" />
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="sal-other"><span data-lbl="salOther">Other Deductions</span><span class="input-addon" data-currency-badge>USD</span></label>
+              <input id="sal-other" type="number" class="form-input" value="200" min="0" step="any" placeholder="e.g. 0 or 200" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="sal-bonus"><span data-lbl="salBonus">Bonuses / Allowances</span><span class="input-addon" data-currency-badge>USD</span></label>
+              <input id="sal-bonus" type="number" class="form-input" value="1000" min="0" step="any" placeholder="e.g. 0 or 1000" />
+            </div>
+          </div>
+          <div id="calc-error" class="error-banner" role="alert"></div>
+          <div class="btn-row">
+            <button id="calc-btn" type="button" class="btn btn-primary" data-i18n="calculate">احسب الآن</button>
+            <button id="reset-btn" type="button" class="btn btn-secondary" data-i18n="reset">إعادة ضبط</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="resultsTitle">النتائج الفورية</h2>
+        <div class="result-hero">
+          <div class="result-hero-label" data-lbl="salHero">Net Monthly Salary</div>
+          <div id="res-net-mo" class="result-hero-value">—</div>
+        </div>
+        <div class="metrics-grid">
+          <div class="metric-box"><div class="metric-label" data-lbl="salYearly">Net Yearly Salary</div><div id="res-net-yr" class="metric-value">—</div></div>
+          <div class="metric-box"><div class="metric-label" data-lbl="salTaxAmt">Tax Amount</div><div id="res-tax-amt" class="metric-value">—</div></div>
+          <div class="metric-box"><div class="metric-label" data-lbl="salInsAmt">Insurance Amount</div><div id="res-ins-amt" class="metric-value">—</div></div>
+        </div>
+        <div class="notice-box" data-lbl="salNotice">Estimate only, laws differ by country, check official authority in your country. Tax brackets and social insurance rates are fully editable above.</div>
+        <div class="action-bar">
+          <button type="button" class="action-btn" data-action="copy" data-i18n="copyResult">Copy Result</button>
+          <button type="button" class="action-btn" data-action="share" data-i18n="share">Share</button>
+          <button type="button" class="action-btn" data-action="print" data-i18n="printPdf">Print / PDF</button>
+        </div>
+      </div>
+    </section>
+
+        <!-- Google AdSense Here -->
+    <div class="ads-slot ads-in-calculator" data-slot="in-calculator" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <section class="chart-section">
+      <div class="chart-grid two-charts">
+        <div class="chart-wrap">
+          <h3 class="chart-title" data-lbl="salChartTitle">Salary &amp; Deductions Breakdown</h3>
+          <canvas id="chart-sal" class="chart-canvas"></canvas>
+        </div>
+        <div class="table-section" style="margin-top:0;">
+          <h3 class="chart-title" data-lbl="salTableTitle">Monthly Payslip Breakdown</h3>
+          <table class="data-table">
+            <thead><tr><th data-lbl="colItem">Item</th><th data-lbl="colAmount">Amount</th></tr></thead>
+            <tbody id="sal-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <article class="seo-article">
+      <h2>الفرق بين الراتب الإجمالي والراتب الصافي</h2>
+      <p>عند التفاوض على عرض وظيفي جديد، يُذكر غالباً الراتب الإجمالي (Gross Salary) قبل الخصومات القانونية مثل ضريبة الدخل والتأمينات الاجتماعية أو التقاعدية. يساعدك حساب الراتب الصافي (Net Salary) على معرفة المبلغ الحقيقي المتاح لميزانيتك الشهرية.</p>
+
+      <h2>معادلة حساب الراتب الصافي</h2>
+      <div class="formula-block">Tax Amount = Gross × (Tax% / 100)
+Insurance Amount = Gross × (Insurance% / 100)
+Net Monthly = Gross - Tax Amount - Insurance Amount - Other + Bonus
+Net Yearly = Net Monthly × 12</div>
+
+            <!-- Google AdSense Here -->
+      <div class="ads-slot ads-in-article" data-slot="in-article" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+      <h2>مثال تطبيقي بالأرقام خطوة بخطوة</h2>
+      <div class="example-box">
+        <p><strong>المعطيات:</strong> راتب إجمالي 12,000، ضريبة 10%، تأمينات 9%، استقطاعات أخرى 200، مكافآت 1,000.</p>
+        <ol>
+          <li>قيمة الضريبة = 12,000 × 10% = <strong>1,200</strong>.</li>
+          <li>قيمة التأمينات = 12,000 × 9% = <strong>1,080</strong>.</li>
+          <li>الصافي الشهري = 12,000 - 1,200 - 1,080 - 200 + 1,000 = <strong>10,520</strong>.</li>
+          <li>الصافي السنوي = 10,520 × 12 = <strong>126,240</strong>.</li>
+        </ol>
+      </div>
+
+      <h2>طريقة استخدام الحاسبة</h2>
+      <p>أدخل راتبك الإجمالي، وحدد نسب الضريبة والتأمينات المطبقة في بلدك (مثلاً 0% للضريبة في بعض دول الخليج)، وأي بدلات أو سلف شهرية مخصومة.</p>
+
+      <h2>الأسئلة الشائعة حول حساب الراتب</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>هل أضع الضريبة 0% إذا كانت دولتي لا تفرض ضريبة دخل؟</summary><div class="faq-answer">نعم، ضع نسبة الضريبة 0% واكتفِ بنسبة التأمينات الاجتماعية المعمول بها في بلدك.</div></details>
+        <details class="faq-item"><summary>كيف أحسب راتبي الصافي إذا كانت لدي سلفة شهرية؟</summary><div class="faq-answer">أدخل قيمة القسط الشهري للسلفة في خانة "استقطاعات أخرى".</div></details>
+        <details class="faq-item"><summary>هل تشمل الحاسبة المكافآت السنوية؟</summary><div class="faq-answer">للمكافآت السنوية، اقسم المكافأة على 12 وأضفها إلى خانة المكافآت الشهرية.</div></details>
+        <details class="faq-item"><summary>ماذا يحدث إذا تجاوز مجموع الخصومات الراتب الإجمالي؟</summary><div class="faq-answer">تعرض الحاسبة رسالة تنبيه تمنع ظهور نتائج سالبة غير منطقية.</div></details>
+        <details class="faq-item"><summary>هل يمكن طباعة كشف الراتب؟</summary><div class="faq-answer">نعم، اضغط زر طباعة / PDF للحصول على نسخة مرتبة جاهزة للحفظ.</div></details>
+      </div>
+    </article>
+
+    <section class="related-section">
+      <h2 data-i18n="relatedTitle">حاسبات ذات صلة</h2>
+      <div class="related-grid">
+        <a href="retirement-calculator.html" class="calc-card" data-related-slug="retirement-calculator.html"><span class="calc-card-kicker">تقاعد</span><span class="calc-card-title">حاسبة التقاعد</span><span class="calc-card-desc">تقدير المعاش ومكافأة نهاية الخدمة.</span></a>
+        <a href="loan-calculator.html" class="calc-card" data-related-slug="loan-calculator.html"><span class="calc-card-kicker">تمويل</span><span class="calc-card-title">حاسبة القروض</span><span class="calc-card-desc">قارن القسط الشهري مع دخلك الصافي.</span></a>
+        <a href="zakat-calculator.html" class="calc-card" data-related-slug="zakat-calculator.html"><span class="calc-card-kicker">زكاة</span><span class="calc-card-title">حاسبة الزكاة</span><span class="calc-card-desc">احسب زكاة المدخرات المتراكمة.</span></a>
+      </div>
+    </section>
+      </div>
+      <aside class="calc-sidebar" aria-label="Sidebar">
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-sidebar-footer" data-slot="sidebar-footer" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Google AdSense Here -->
+  <div class="ads-slot ads-mobile-sticky" data-slot="mobile-sticky-bottom" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span> <button type="button" class="ads-close-btn" aria-label="Close ad">×</button></div>
+
+  <footer id="site-footer" class="site-footer"><div class="container footer-inner"><a href="index.html" class="footer-brand-logo" aria-label="Hasiba - حاسبة"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" width="60" height="60" loading="lazy" /></a><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:contact@hasiba.online">contact@hasiba.online</a></nav><div class="footer-copy">© 2026 Hasiba (hasiba.online) — All rights reserved</div></div></footer>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/script.js"></script>
+  <script defer src="js/calculators.js"></script>
+</body>
+</html>

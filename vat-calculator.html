@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VAT Calculator — Add &amp; Remove Tax (Saudi 15%, UAE 5%, Egypt 14%, Algeria 19%, Morocco 20%) | Hasiba - حاسبة</title>
+  <meta name="description" content="Calculate VAT effortlessly by adding or removing tax with country presets for Saudi Arabia 15%, UAE 5%, Egypt 14%, Algeria 19%, Morocco 20%, or any custom editable rate." />
+  <link rel="canonical" href="https://hasiba.online/vat-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasiba.online/vat-calculator.html" />
+  <meta property="og:title" content="VAT Calculator (Add &amp; Remove Tax) | Hasiba - حاسبة" />
+  <meta property="og:description" content="Add VAT or extract VAT from a gross total with country presets and custom rate support." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <meta property="og:image:width" content="1254" />
+  <meta property="og:image:height" content="1254" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('hasiba_theme')==='dark')document.documentElement.classList.add('dark');var l=localStorage.getItem('hasiba_lang')||'en';document.documentElement.lang=l;document.documentElement.dir=(l==='ar'||l==='ur')?'rtl':'ltr';}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "VAT Calculator - Hasiba",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "How do you add VAT to a net price?", "acceptedAnswer": { "@type": "Answer", "text": "Multiply the net amount by (1 + VAT% / 100). For example, at 15% VAT on 1,000, the VAT is 150 and the total with VAT is 1,150." } },
+          { "@type": "Question", "name": "How do you remove VAT from a tax-inclusive price?", "acceptedAnswer": { "@type": "Answer", "text": "Divide the gross total by (1 + VAT% / 100) to find the net price, not by subtracting the percentage directly. For 1,150 inclusive of 15% VAT: 1,150 / 1.15 = 1,000 net and 150 VAT." } },
+          { "@type": "Question", "name": "What are the standard VAT rates in Saudi Arabia, UAE, Egypt, Algeria, and Morocco?", "acceptedAnswer": { "@type": "Answer", "text": "Standard rates are 15% in Saudi Arabia, 5% in UAE, 14% in Egypt, 19% in Algeria, and 20% in Morocco, though reduced or zero rates may apply to essential goods." } },
+          { "@type": "Question", "name": "Can I enter a custom VAT rate?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, select Other or type any percentage directly into the editable VAT Rate field." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-calc-id="vat-calculator" data-calc-slug="vat-calculator.html">
+  <header id="site-header" class="site-header"><div class="container header-inner"><a href="index.html" class="brand-link" dir="ltr"><span class="brand-logo-wrap"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" class="brand-logo-img" width="34" height="34" /></span><span class="brand-text"><span class="brand-text-desktop">Hasiba - </span><span>حاسبة</span></span></a><nav class="footer-links" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container">
+    <!-- Google AdSense Here -->
+    <div class="ads-slot ads-header-banner" data-slot="header-banner" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <div class="page-with-sidebar">
+      <div class="calc-main-col">
+        <nav class="breadcrumbs"><a href="index.html" data-i18n="home">Home</a><span>/</span><span data-calc-breadcrumb>VAT Calculator (Add &amp; Remove Tax)</span></nav>
+
+        <div class="page-hero-head">
+          <h1 id="calc-h1">حاسبة ضريبة القيمة المضافة VAT</h1>
+          <p id="calc-subtitle" class="page-subtitle">إضافة أو إزالة ضريبة القيمة المضافة مع اختيار الدولة (السعودية، الإمارات، مصر، الجزائر، المغرب).</p>
+        </div>
+
+        <section class="calc-workspace">
+          <div class="panel">
+            <h2 class="panel-title" data-i18n="inputsTitle">Calculation Inputs</h2>
+            <div class="tabs-bar">
+              <button type="button" class="tab-btn active" data-vat-mode="add" data-lbl="vatTabAdd">Add VAT (+Tax)</button>
+              <button type="button" class="tab-btn" data-vat-mode="remove" data-lbl="vatTabRemove">Remove VAT (-Tax)</button>
+            </div>
+            <div class="form-grid">
+              <div class="field-group">
+                <label class="field-label" for="vat-amount"><span data-lbl="vatAmountLbl">Amount</span><span class="input-addon" data-currency-badge>USD</span></label>
+                <input id="vat-amount" type="number" class="form-input" value="1000" min="0" step="any" required />
+              </div>
+              <div class="form-grid-2">
+                <div class="field-group">
+                  <label class="field-label" for="vat-country" data-lbl="vatCountryLbl">Country / Standard VAT Rate</label>
+                  <select id="vat-country" class="form-select">
+                    <option value="saudi" selected data-lbl="vatOptSa">Saudi Arabia (15%)</option>
+                    <option value="uae" data-lbl="vatOptAe">UAE (5%)</option>
+                    <option value="egypt" data-lbl="vatOptEg">Egypt (14%)</option>
+                    <option value="algeria" data-lbl="vatOptDz">Algeria (19%)</option>
+                    <option value="morocco" data-lbl="vatOptMa">Morocco (20%)</option>
+                    <option value="other" data-lbl="vatOptOther">Other / Custom Rate (%)</option>
+                  </select>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="vat-rate" data-lbl="vatRateLbl">VAT Rate % (editable)</label>
+                  <input id="vat-rate" type="number" class="form-input" value="15" min="0" max="100" step="0.1" />
+                </div>
+              </div>
+              <div id="calc-error" class="error-banner" role="alert"></div>
+              <div class="btn-row">
+                <button id="calc-btn" type="button" class="btn btn-primary" data-i18n="calculate">Calculate</button>
+                <button id="reset-btn" type="button" class="btn btn-secondary" data-i18n="reset">Reset</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2 class="panel-title" data-i18n="resultsTitle">Instant Results</h2>
+            <div class="result-hero">
+              <div id="res-vat-hero-lbl" class="result-hero-label" data-lbl="vatHeroAdd">Total with VAT</div>
+              <div id="res-vat-hero" class="result-hero-value">—</div>
+            </div>
+            <div class="metrics-grid">
+              <div class="metric-box"><div class="metric-label" data-lbl="vatNetLbl">Amount without VAT</div><div id="res-vat-net" class="metric-value">—</div></div>
+              <div class="metric-box"><div class="metric-label" data-lbl="vatAmtLbl">VAT Amount</div><div id="res-vat-amt" class="metric-value">—</div></div>
+              <div class="metric-box"><div class="metric-label" data-lbl="vatGrossLbl">Total with VAT</div><div id="res-vat-total" class="metric-value">—</div></div>
+            </div>
+            <div class="notice-box" data-lbl="vatDisclaimer">Estimate only — VAT rates, exemptions, and local rules differ by country and product category. Check the official tax authority in your country.</div>
+            <div class="action-bar">
+              <button type="button" class="action-btn" data-action="copy" data-i18n="copyResult">Copy Result</button>
+              <button type="button" class="action-btn" data-action="share" data-i18n="share">Share</button>
+              <button type="button" class="action-btn" data-action="print" data-i18n="printPdf">Print / PDF</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-in-calculator" data-slot="in-calculator" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+        <section class="chart-section">
+          <div class="chart-wrap">
+            <h3 class="chart-title" data-lbl="vatChartTitle">Net Amount vs. VAT Breakdown</h3>
+            <canvas id="chart-vat" class="chart-canvas"></canvas>
+          </div>
+        </section>
+
+        <section class="table-section">
+          <h2 class="panel-title" data-lbl="vatTableTitle">VAT Calculation Breakdown</h2>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th data-lbl="colItem">Item</th>
+                  <th data-lbl="colValue">Value</th>
+                </tr>
+              </thead>
+              <tbody id="vat-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <article class="seo-article">
+          <h2>How to Add or Remove Value Added Tax (VAT)</h2>
+          <p>Value Added Tax (VAT / TVA) is a consumption tax added to goods and services at each stage of supply. Whether you are preparing an invoice before tax or extracting tax from a gross receipt, using the proper multiplier ensures exact accounting.</p>
+
+          <div class="formula-block">Add VAT Mode:
+VAT Amount = Net Amount × (Rate / 100)
+Total with VAT = Net Amount × (1 + Rate / 100)
+
+Remove VAT Mode (Reverse VAT):
+Amount without VAT = Total with VAT / (1 + Rate / 100)
+VAT Amount = Total with VAT - Amount without VAT</div>
+
+          <!-- Google AdSense Here -->
+          <div class="ads-slot ads-in-article" data-slot="in-article" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+          <h2>Examples per Country (1,000 Base Amount)</h2>
+          <div class="example-box">
+            <ul>
+              <li><strong>Saudi Arabia (15% VAT):</strong> Net 1,000 + VAT 150 = <code>1,150</code> (Removing 15% from 1,150 → <code>1,150 / 1.15 = 1,000</code>).</li>
+              <li><strong>UAE (5% VAT):</strong> Net 1,000 + VAT 50 = <code>1,050</code>.</li>
+              <li><strong>Egypt (14% VAT):</strong> Net 1,000 + VAT 140 = <code>1,140</code>.</li>
+              <li><strong>Algeria (19% TVA):</strong> Net 1,000 + TVA 190 = <code>1,190</code>.</li>
+              <li><strong>Morocco (20% TVA):</strong> Net 1,000 + TVA 200 = <code>1,200</code>.</li>
+            </ul>
+          </div>
+
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item"><summary>Why can I not subtract 15% directly to remove 15% VAT?</summary><div class="faq-answer">Because VAT is calculated on the net amount, not the gross total. Subtracting 15% from 1,150 gives 977.50 instead of 1,000. Dividing by 1.15 gives the exact net amount of 1,000.</div></details>
+            <details class="faq-item"><summary>Does the calculator update with my selected global currency?</summary><div class="faq-answer">Yes, switching currencies in the top bar updates all monetary fields and result formatting across 15 global currencies.</div></details>
+            <details class="faq-item"><summary>Are all items taxed at the standard VAT rate?</summary><div class="faq-answer">No. Many countries apply reduced or 0% rates to healthcare, basic food, education, or exports. Check your local tax authority and enter the exact applicable rate in the editable field.</div></details>
+          </div>
+        </article>
+
+        <section class="related-section">
+          <h2 data-i18n="relatedTitle">Related Calculators</h2>
+          <div class="related-grid">
+            <a href="discount-profit-calculator.html" class="calc-card" data-related-slug="discount-profit-calculator.html"><span class="calc-card-kicker">Discounts &amp; Profit</span><span class="calc-card-title">Discount &amp; Profit Margin Calculator</span><span class="calc-card-desc">Calculate sale price, savings, profit margin %, and markup %.</span></a>
+            <a href="percentage-calculator.html" class="calc-card" data-related-slug="percentage-calculator.html"><span class="calc-card-kicker">Percentages</span><span class="calc-card-title">Percentage Calculator</span><span class="calc-card-desc">Compute X% of Y and percentage changes quickly.</span></a>
+            <a href="currency-converter.html" class="calc-card" data-related-slug="currency-converter.html"><span class="calc-card-kicker">Currencies</span><span class="calc-card-title">Currency Converter</span><span class="calc-card-desc">Convert instantly between 15 global currencies.</span></a>
+          </div>
+        </section>
+      </div>
+      <aside class="calc-sidebar" aria-label="Sidebar">
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-sidebar-footer" data-slot="sidebar-footer" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Google AdSense Here -->
+  <div class="ads-slot ads-mobile-sticky" data-slot="mobile-sticky-bottom" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span> <button type="button" class="ads-close-btn" aria-label="Close ad">×</button></div>
+
+  <footer id="site-footer" class="site-footer"><div class="container footer-inner"><a href="index.html" class="footer-brand-logo" aria-label="Hasiba - حاسبة"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" width="60" height="60" loading="lazy" /></a><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:contact@hasiba.online">contact@hasiba.online</a></nav><div class="footer-copy">© 2026 Hasiba (hasiba.online) — All rights reserved</div></div></footer>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/script.js"></script>
+  <script defer src="js/calculators.js"></script>
+</body>
+</html>

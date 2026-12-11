@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Hasiba - حاسبة",
+  "short_name": "حاسبة Hasiba",
+  "description": "منصة حاسبة العالمية — 25 حاسبة دقيقة ومجانية للمال والضرائب والصحة والتعليم والعلوم وتحويل الوحدات.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0F766E",
+  "theme_color": "#0F766E",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

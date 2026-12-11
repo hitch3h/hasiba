@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حاسبة السعرات الحرارية والماكروز (BMR & TDEE) | Hasiba - حاسبة</title>
+  <meta name="description" content="احسب معدل الأيض الأساسي BMR وإجمالي السعرات اليومية TDEE والماكروز (بروتين، كربوهيدرات، دهون) لإنقاص الوزن أو زيادته." />
+  <link rel="canonical" href="https://hasiba.online/calorie-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasiba.online/calorie-calculator.html" />
+  <meta property="og:title" content="حاسبة السعرات الحرارية والماكروز | Hasiba - حاسبة" />
+  <meta property="og:description" content="حساب السعرات الحرارية اليومية وتوزيع الماكروز حسب هدفك." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <meta property="og:image:width" content="1254" />
+  <meta property="og:image:height" content="1254" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('hasiba_theme')==='dark')document.documentElement.classList.add('dark');var l=localStorage.getItem('hasiba_lang')||'en';document.documentElement.lang=l;document.documentElement.dir=(l==='ar'||l==='ur')?'rtl':'ltr';}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "حاسبة السعرات الحرارية - Hasiba",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "ما هو الفرق بين BMR و TDEE؟", "acceptedAnswer": { "@type": "Answer", "text": "BMR هو معدل الحرق الأساسي في حالة الراحة التامة، بينما TDEE هو إجمالي السعرات المحروقة يومياً مع النشاط والحركة." } },
+          { "@type": "Question", "name": "كم سعرة أخصم لإنقاص الوزن؟", "acceptedAnswer": { "@type": "Answer", "text": "خصم 500 سعرة يومياً من TDEE يؤدي إلى خسارة صحية بمعدل نصف كيلوغرام أسبوعياً تقريباً." } },
+          { "@type": "Question", "name": "كم سعرة أزيد لاكتساب العضلات والوزن؟", "acceptedAnswer": { "@type": "Answer", "text": "إضافة 300 سعرة يومياً فوق معدل الثبات TDEE يدعم البناء العضلي دون تراكم دهون زائدة." } },
+          { "@type": "Question", "name": "كيف تُحول السعرات إلى غرامات بروتين وكربوهيدرات ودهون؟", "acceptedAnswer": { "@type": "Answer", "text": "كل 1 غرام بروتين = 4 سعرات، كل 1 غرام كربوهيدرات = 4 سعرات، وكل 1 غرام دهون = 9 سعرات." } },
+          { "@type": "Question", "name": "أي معادلة تستخدمها الحاسبة؟", "acceptedAnswer": { "@type": "Answer", "text": "تستخدم معادلة ميفلين-سانت جوير (Mifflin-St Jeor) المعتمدة كأدق معادلة علمية حالياً." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-calc-id="calorie-calculator" data-calc-slug="calorie-calculator.html">
+  <header id="site-header" class="site-header"><div class="container header-inner"><a href="index.html" class="brand-link" dir="ltr"><span class="brand-logo-wrap"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" class="brand-logo-img" width="34" height="34" /></span><span class="brand-text"><span class="brand-text-desktop">Hasiba - </span><span>حاسبة</span></span></a><nav class="footer-links" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container">
+    <!-- Google AdSense Here -->
+    <div class="ads-slot ads-header-banner" data-slot="header-banner" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <div class="page-with-sidebar">
+      <div class="calc-main-col">
+    <nav class="breadcrumbs"><a href="index.html" data-i18n="home">Home</a><span>/</span><span data-calc-breadcrumb>Calorie &amp; Macro Calculator</span></nav>
+
+    <div class="page-hero-head">
+      <h1 id="calc-h1">حاسبة السعرات الحرارية والماكروز — حساب BMR و TDEE</h1>
+      <p id="calc-subtitle" class="page-subtitle">احسب سعراتك اليومية المستهدفة للتخسيس أو التثبيت أو التضخيم مع توزيع البروتين والكربوهيدرات والدهون بالغرام.</p>
+    </div>
+
+    <section class="calc-workspace">
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="inputsTitle">بيانات الحساب</h2>
+        <div class="form-grid">
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="cal-age" data-lbl="ageYears">Age (years)</label>
+              <input id="cal-age" type="number" class="form-input" value="30" min="10" max="120" step="1" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="cal-gender" data-lbl="genderLbl">Gender</label>
+              <select id="cal-gender" class="form-select">
+                <option value="male" selected data-lbl="male">Male</option>
+                <option value="female" data-lbl="female">Female</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="cal-weight" data-lbl="weightKg">Weight (kg)</label>
+              <input id="cal-weight" type="number" class="form-input" value="75" min="20" step="0.1" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="cal-height" data-lbl="heightCm">Height (cm)</label>
+              <input id="cal-height" type="number" class="form-input" value="175" min="80" step="0.5" />
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="cal-activity" data-lbl="calActivity">Daily Activity Level</label>
+              <select id="cal-activity" class="form-select">
+                <option value="1.2" data-lbl="calAct1">Sedentary / Office (1.2)</option>
+                <option value="1.375" data-lbl="calAct2">Light Exercise 1–3 days (1.375)</option>
+                <option value="1.55" selected data-lbl="calAct3">Moderate 3–5 days (1.55)</option>
+                <option value="1.725" data-lbl="calAct4">Active 6–7 days (1.725)</option>
+                <option value="1.9" data-lbl="calAct5">Athlete / Very Active (1.9)</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="cal-goal" data-lbl="calGoal">Goal</label>
+              <select id="cal-goal" class="form-select">
+                <option value="lose" data-lbl="calLose">Lose Weight (-500 kcal)</option>
+                <option value="maintain" selected data-lbl="calMaintain">Maintain Weight</option>
+                <option value="gain" data-lbl="calGain">Gain Weight (+300 kcal)</option>
+              </select>
+            </div>
+          </div>
+          <div id="calc-error" class="error-banner" role="alert"></div>
+          <div class="btn-row">
+            <button id="calc-btn" type="button" class="btn btn-primary" data-i18n="calculate">Calculate</button>
+            <button id="reset-btn" type="button" class="btn btn-secondary" data-i18n="reset">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="resultsTitle">النتائج الفورية</h2>
+        <div class="result-hero">
+          <div class="result-hero-label" data-lbl="calHero">Daily Target Calories</div>
+          <div id="res-target" class="result-hero-value">—</div>
+        </div>
+        <div class="metrics-grid">
+          <div class="metric-box"><div class="metric-label" data-lbl="calBmr">Basal Metabolic Rate (BMR)</div><div id="res-bmr" class="metric-value">—</div></div>
+          <div class="metric-box"><div class="metric-label" data-lbl="calTdee">Total Daily Burn (TDEE)</div><div id="res-tdee" class="metric-value">—</div></div>
+          <div class="metric-box"><div class="metric-label" data-lbl="calProtein">Protein (30%)</div><div id="res-protein" class="metric-value">—</div></div>
+          <div class="metric-box"><div class="metric-label" data-lbl="calCarbs">Carbs (40%)</div><div id="res-carbs" class="metric-value">—</div></div>
+          <div class="metric-box"><div class="metric-label" data-lbl="calFat">Healthy Fats (30%)</div><div id="res-fat" class="metric-value">—</div></div>
+        </div>
+        <div class="action-bar">
+          <button type="button" class="action-btn" data-action="copy" data-i18n="copyResult">Copy Result</button>
+          <button type="button" class="action-btn" data-action="share" data-i18n="share">Share</button>
+          <button type="button" class="action-btn" data-action="print" data-i18n="printPdf">Print / PDF</button>
+        </div>
+      </div>
+    </section>
+
+        <!-- Google AdSense Here -->
+    <div class="ads-slot ads-in-calculator" data-slot="in-calculator" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <section class="chart-section">
+      <div class="chart-wrap">
+        <h3 class="chart-title" data-lbl="calChartTitle">Macronutrient Split</h3>
+        <canvas id="chart-cal" class="chart-canvas"></canvas>
+      </div>
+    </section>
+
+    <article class="seo-article">
+      <h2>كيف تُحسب السعرات الحرارية اليومية؟</h2>
+      <p>تعتمد الحاسبة على معادلة <strong>Mifflin-St Jeor</strong> لتقدير معدل الأيض الأساسي (BMR)، ثم تضربه في معامل النشاط البدني للحصول على إجمالي الطاقة المستهلكة يومياً (TDEE)، وبعدها تعدّل الرقم حسب هدفك وتقسمه إلى غرامات بروتين وكربوهيدرات ودهون.</p>
+
+      <h2>معادلة ميفلين-سانت جوير والماكروز</h2>
+      <div class="formula-block">Men BMR   = 10×Weight + 6.25×Height - 5×Age + 5
+Women BMR = 10×Weight + 6.25×Height - 5×Age - 161
+TDEE = BMR × Activity Factor
+Protein = (Target × 30%) / 4 g | Carbs = (Target × 40%) / 4 g | Fat = (Target × 30%) / 9 g</div>
+
+            <!-- Google AdSense Here -->
+      <div class="ads-slot ads-in-article" data-slot="in-article" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+      <h2>مثال تطبيقي بالأرقام خطوة بخطوة</h2>
+      <div class="example-box">
+        <p><strong>المعطيات:</strong> رجل عمره 30 سنة، وزنه 75 كجم، طوله 175 سم، نشاط متوسط (1.55)، الهدف تثبيت الوزن.</p>
+        <ol>
+          <li><code>BMR = 10(75) + 6.25(175) - 5(30) + 5 = 750 + 1093.75 - 150 + 5 = 1,698.75 kcal</code>.</li>
+          <li><code>TDEE = 1,698.75 × 1.55 = 2,633 kcal</code>.</li>
+          <li>توزيع الماكروز: بروتين <strong>197g</strong>، كربوهيدرات <strong>263g</strong>، دهون <strong>88g</strong>.</li>
+        </ol>
+      </div>
+
+      <h2>طريقة استخدام الحاسبة</h2>
+      <p>أدخل عمرك وجنسك ووزنك وطولك ومستوى نشاطك الأسبوعي الحقيقي، ثم اختر هدفك لتظهر أرقام السعرات والماكروز فوراً.</p>
+
+      <h2>الأسئلة الشائعة حول السعرات الحرارية</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>هل يجب أن آكل أقل من BMR لخسارة الوزن؟</summary><div class="faq-answer">لا يُنصح بالنزول لفترة طويلة تحت معدل الأيض الأساسي BMR؛ يكفي خصم 500 سعرة من TDEE.</div></details>
+        <details class="faq-item"><summary>لماذا نسبة البروتين 30%؟</summary><div class="faq-answer">يساعد البروتين على الشبع والحفاظ على الكتلة العضلية أثناء خسارة الدهون أو بناء العضلات.</div></details>
+        <details class="faq-item"><summary>كم مرة أعيد حساب سعراتي؟</summary><div class="faq-answer">يُفضل إعادة الحساب كلما تغير وزنك بمقدار 4 إلى 5 كيلوغرامات.</div></details>
+        <details class="faq-item"><summary>هل الحاسبة تغني عن استشارة أخصائي التغذية؟</summary><div class="faq-answer">هي دليل علمي دقيق للأصحاء، أما ذوو الحالات المرضية الخاصة فيُستحسن مراجعة الطبيب.</div></details>
+        <details class="faq-item"><summary>كيف أحسب مؤشر كتلة الجسم لدي؟</summary><div class="faq-answer">انتقل إلى حاسبة كتلة الجسم BMI لقياس الوزن المثالي لطولك.</div></details>
+      </div>
+    </article>
+
+    <section class="related-section">
+      <h2 data-i18n="relatedTitle">حاسبات ذات صلة</h2>
+      <div class="related-grid">
+        <a href="bmi-calculator.html" class="calc-card" data-related-slug="bmi-calculator.html"><span class="calc-card-kicker">صحة</span><span class="calc-card-title">حاسبة مؤشر كتلة الجسم BMI</span><span class="calc-card-desc">تحقق من نطاق وزنك الصحي.</span></a>
+        <a href="water-calculator.html" class="calc-card" data-related-slug="water-calculator.html"><span class="calc-card-kicker">ترطيب</span><span class="calc-card-title">حاسبة احتياج الماء اليومي</span><span class="calc-card-desc">احسب كمية الماء المناسبة لنشاطك.</span></a>
+        <a href="age-calculator.html" class="calc-card" data-related-slug="age-calculator.html"><span class="calc-card-kicker">تاريخ</span><span class="calc-card-title">حاسبة العمر</span><span class="calc-card-desc">معرفة العمر الدقيق بالأيام والسنوات.</span></a>
+      </div>
+    </section>
+      </div>
+      <aside class="calc-sidebar" aria-label="Sidebar">
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-sidebar-footer" data-slot="sidebar-footer" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Google AdSense Here -->
+  <div class="ads-slot ads-mobile-sticky" data-slot="mobile-sticky-bottom" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span> <button type="button" class="ads-close-btn" aria-label="Close ad">×</button></div>
+
+  <footer id="site-footer" class="site-footer"><div class="container footer-inner"><a href="index.html" class="footer-brand-logo" aria-label="Hasiba - حاسبة"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" width="60" height="60" loading="lazy" /></a><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:contact@hasiba.online">contact@hasiba.online</a></nav><div class="footer-copy">© 2026 Hasiba (hasiba.online) — All rights reserved</div></div></footer>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/script.js"></script>
+  <script defer src="js/calculators.js"></script>
+</body>
+</html>

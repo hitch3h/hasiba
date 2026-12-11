@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scientific Calculator | Hasiba - حاسبة</title>
+  <meta name="description" content="Free online scientific calculator with trigonometry (sin, cos, tan, inverse), logarithms (log, ln), roots, powers, factorial, DEG/RAD toggle, memory, keyboard shortcuts, and calculation history." />
+  <link rel="canonical" href="https://hasiba.online/scientific-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasiba.online/scientific-calculator.html" />
+  <meta property="og:title" content="Scientific Calculator — Trigonometry, Logs &amp; Memory | Hasiba - حاسبة" />
+  <meta property="og:description" content="Full online scientific calculator with sin, cos, tan, log, ln, √, ∛, powers, factorial, DEG/RAD mode, memory keys, and history." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <meta property="og:image:width" content="1254" />
+  <meta property="og:image:height" content="1254" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('hasiba_theme')==='dark')document.documentElement.classList.add('dark');var l=localStorage.getItem('hasiba_lang')||'en';document.documentElement.lang=l;document.documentElement.dir=(l==='ar'||l==='ur')?'rtl':'ltr';}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Hasiba Scientific Calculator",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "url": "https://hasiba.online/scientific-calculator.html",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "ما الفرق بين وضع DEG ووضع RAD في الدوال المثلثية؟", "acceptedAnswer": { "@type": "Answer", "text": "وضع DEG يحسب الزوايا بالدرجات (مثلاً sin(30°) = 0.5 و cos(60°) = 0.5)، بينما وضع RAD يحسبها بالراديان (مثلاً sin(π/6) = 0.5)." } },
+          { "@type": "Question", "name": "ما الفرق بين زر log وزر ln؟", "acceptedAnswer": { "@type": "Answer", "text": "الدالة log تحسب اللوغاريتم العشري للأساس 10 (مثل log(100) = 2)، بينما الدالة ln تحسب اللوغاريتم الطبيعي للأساس النيبيري e (مثل ln(e) = 1)." } },
+          { "@type": "Question", "name": "كيف أستخدم أزرار الذاكرة MC و MR و M+ و M-؟", "acceptedAnswer": { "@type": "Answer", "text": "M+ يضيف النتيجة الحالية إلى الذاكرة، M- يطرحها من الذاكرة، MR يستدعي القيمة المحفوظة داخل المعادلة، وMC يمسح الذاكرة إلى الصفر." } },
+          { "@type": "Question", "name": "كيف أحسب المضروب (!) والأسس والجذور؟", "acceptedAnswer": { "@type": "Answer", "text": "أدخل العدد ثم اضغط ! لحساب المضروب (مثل 5! = 120)، واستخدم x^y لحساب أي أس (مثل 2^10 = 1024)، و√ أو ∛ للجذر التربيعي والتكعيبي." } },
+          { "@type": "Question", "name": "هل تدعم الحاسبة اختصارات لوحة المفاتيح وحفظ السجل؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم، تدعم الأرقام والعمليات + - * / ^ % والأقواس، ومفتاح Enter للحساب وEsc للمسح، مع حفظ آخر 10 عمليات حسابية وإمكانية نسخ كل منها." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-calc-id="scientific-calculator" data-calc-slug="scientific-calculator.html">
+  <header id="site-header" class="site-header"><div class="container header-inner"><a href="index.html" class="brand-link" dir="ltr"><span class="brand-logo-wrap"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" class="brand-logo-img" width="34" height="34" /></span><span class="brand-text"><span class="brand-text-desktop">Hasiba - </span><span>حاسبة</span></span></a><nav class="footer-links" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container">
+    <!-- Google AdSense Here -->
+    <div class="ads-slot ads-header-banner" data-slot="header-banner" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <div class="page-with-sidebar">
+      <div class="calc-main-col">
+        <nav class="breadcrumbs"><a href="index.html" data-i18n="home">Home</a><span>/</span><span data-calc-breadcrumb>Scientific Calculator</span></nav>
+
+        <div class="page-hero-head">
+          <h1 id="calc-h1">الحاسبة العلمية المتقدمة — الدوال المثلثية، اللوغاريتمات، الأسس والذاكرة</h1>
+          <p id="calc-subtitle" class="page-subtitle">حاسبة علمية دقيقة تدعم الدرجات والراديان (DEG/RAD)، الدوال المثلثية والعكسية، الجذور، الأسس، المضروب، الذاكرة، اختصارات لوحة المفاتيح، وسجل آخر 10 عمليات.</p>
+        </div>
+
+        <section class="sci-workspace">
+          <div class="panel">
+            <div class="sci-display" dir="ltr">
+              <div class="sci-status-bar">
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <span data-lbl="sciAngleMode">Angle Unit</span>
+                  <div class="sci-angle-switch" role="group" aria-label="Angle unit">
+                    <button id="sci-deg-btn" type="button" class="sci-mode-btn active" aria-pressed="true">DEG</button>
+                    <button id="sci-rad-btn" type="button" class="sci-mode-btn" aria-pressed="false">RAD</button>
+                  </div>
+                </div>
+                <span id="sci-mem-badge" class="sci-mem-badge">M: 0</span>
+              </div>
+              <div id="sci-expr" class="sci-expr" aria-live="polite"> </div>
+              <div id="sci-result" class="sci-result" aria-live="polite">0</div>
+            </div>
+
+            <div class="sci-mem-row" dir="ltr" role="group" aria-label="Memory controls">
+              <button type="button" class="sci-key sci-key-mem" data-sci-mem="mc" title="Memory Clear">MC</button>
+              <button type="button" class="sci-key sci-key-mem" data-sci-mem="mr" title="Memory Recall">MR</button>
+              <button type="button" class="sci-key sci-key-mem" data-sci-mem="mplus" title="Memory Add">M+</button>
+              <button type="button" class="sci-key sci-key-mem" data-sci-mem="mminus" title="Memory Subtract">M-</button>
+              <button type="button" class="sci-key sci-key-mem" data-sci-mem="negate" title="Toggle Sign">±</button>
+            </div>
+
+            <div class="sci-keypad" dir="ltr" role="group" aria-label="Scientific keypad">
+              <!-- Row 1: Trigonometry & Logs -->
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="sin(">sin</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="cos(">cos</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="tan(">tan</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="log(">log</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="ln(">ln</button>
+
+              <!-- Row 2: Inverse Trig & Roots -->
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="sin⁻¹(">sin⁻¹</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="cos⁻¹(">cos⁻¹</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="tan⁻¹(">tan⁻¹</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="√(">√</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="∛(">∛</button>
+
+              <!-- Row 3: Powers, Reciprocal, Absolute -->
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="^2">x²</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="^3">x³</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="^">x^y</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="recip">1/x</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="abs(">|x|</button>
+
+              <!-- Row 4: Constants, EXP, Clear, Backspace -->
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="π">π</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="e">e</button>
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="E">EXP</button>
+              <button type="button" class="sci-key sci-key-clear" data-sci-key="clear">C</button>
+              <button type="button" class="sci-key sci-key-clear" data-sci-key="back" aria-label="Backspace">⌫</button>
+
+              <!-- Row 5 -->
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="(">(</button>
+              <button type="button" class="sci-key sci-key-num" data-sci-key="7">7</button>
+              <button type="button" class="sci-key sci-key-num" data-sci-key="8">8</button>
+              <button type="button" class="sci-key sci-key-num" data-sci-key="9">9</button>
+              <button type="button" class="sci-key sci-key-op" data-sci-key="÷">÷</button>
+
+              <!-- Row 6 -->
+              <button type="button" class="sci-key sci-key-fn" data-sci-key=")">)</button>
+              <button type="button" class="sci-key sci-key-num" data-sci-key="4">4</button>
+              <button type="button" class="sci-key sci-key-num" data-sci-key="5">5</button>
+              <button type="button" class="sci-key sci-key-num" data-sci-key="6">6</button>
+              <button type="button" class="sci-key sci-key-op" data-sci-key="×">×</button>
+
+              <!-- Row 7 -->
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="!">!</button>
+              <button type="button" class="sci-key sci-key-num" data-sci-key="1">1</button>
+              <button type="button" class="sci-key sci-key-num" data-sci-key="2">2</button>
+              <button type="button" class="sci-key sci-key-num" data-sci-key="3">3</button>
+              <button type="button" class="sci-key sci-key-op" data-sci-key="-">-</button>
+
+              <!-- Row 8 -->
+              <button type="button" class="sci-key sci-key-fn" data-sci-key="%">%</button>
+              <button type="button" class="sci-key sci-key-num" data-sci-key="0">0</button>
+              <button type="button" class="sci-key sci-key-num" data-sci-key=".">.</button>
+              <button type="button" class="sci-key sci-key-op" data-sci-key="+">+</button>
+              <button type="button" class="sci-key sci-key-eq" data-sci-key="eq">=</button>
+            </div>
+
+            <div id="calc-error" class="error-banner" role="alert" style="margin-top:12px;"></div>
+            <p class="form-hint" data-lbl="sciKeyboardHint" style="margin-top:10px;">Keyboard: 0-9, + - * / ^ ( ) %, Enter = evaluate, Backspace, Esc = Clear.</p>
+
+            <div class="action-bar">
+              <button type="button" class="action-btn" data-action="copy" data-i18n="copyResult">Copy Result</button>
+              <button type="button" class="action-btn" data-action="share" data-i18n="share">Share</button>
+              <button type="button" class="action-btn" data-action="print" data-i18n="printPdf">Print / PDF</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;border-bottom:1px solid var(--border-hairline);padding-bottom:10px;">
+              <h2 class="panel-title" style="margin:0;border:none;padding:0;" data-lbl="sciHistoryTitle">Calculation History (Last 10)</h2>
+              <button id="sci-clear-history" type="button" class="btn btn-secondary" style="min-height:32px;padding:4px 10px;font-size:0.8rem;" data-lbl="sciClearHistory">Clear History</button>
+            </div>
+            <div id="sci-history-list" class="sci-history-list"></div>
+          </div>
+        </section>
+
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-in-calculator" data-slot="in-calculator" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+        <article class="seo-article">
+          <h2>ما هي الحاسبة العلمية المتقدمة وكيف تعمل؟</h2>
+          <p>الحاسبة العلمية على موقع <strong>hasiba.online</strong> أداة مجانية وسريعة لحل المعادلات الرياضية والهندسية والفيزيائية والإحصائية مباشرة من المتصفح، مع الالتزام الكامل بأولوية العمليات الحسابية (الأقواس ثم الأسس والجذور ثم الضرب والقسمة ثم الجمع والطرح).</p>
+
+          <h2>أهم الدوال والاختصارات المتوفرة</h2>
+          <div class="formula-block">Trigonometry (DEG / RAD): sin(x), cos(x), tan(x), sin⁻¹(x), cos⁻¹(x), tan⁻¹(x)
+Logarithms &amp; Powers: log(x) [base 10], ln(x) [base e], x², x³, x^y, √(x), ∛(x)
+Constants &amp; Utilities: π ≈ 3.14159265359, e ≈ 2.71828182846, n!, 1/x, |x|, EXP</div>
+
+          <!-- Google AdSense Here -->
+          <div class="ads-slot ads-in-article" data-slot="in-article" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+          <h2>أمثلة حسابية تطبيقية للتحقق من الدقة</h2>
+          <div class="example-box">
+            <ol>
+              <li><strong>الدوال المثلثية (وضع DEG):</strong> <code>sin(30°) = 0.5</code> و <code>cos(60°) = 0.5</code>.</li>
+              <li><strong>اللوغاريتم العشري:</strong> <code>log(100) = 2</code> لأن <code>10² = 100</code>.</li>
+              <li><strong>الجذر التربيعي والتكعيبي:</strong> <code>√(144) = 12</code> و <code>∛(27) = 3</code>.</li>
+              <li><strong>المضروب (Factorial):</strong> <code>5! = 5 × 4 × 3 × 2 × 1 = 120</code>.</li>
+              <li><strong>الأسس:</strong> <code>2^10 = 1024</code>.</li>
+            </ol>
+          </div>
+
+          <h2>استخدام الذاكرة ولوحة المفاتيح</h2>
+          <p>يمكنك تخزين النتائج الوسيطة باستخدام مفاتيح الذاكرة (<code>MC</code>، <code>MR</code>، <code>M+</code>، <code>M-</code>)، والكتابة مباشرة عبر لوحة المفاتيح باستخدام الأرقام والرموز <code>+ - * / ^ ( ) %</code> مع الضغط على <code>Enter</code> لإظهار النتيجة و<code>Esc</code> لمسح الشاشة.</p>
+
+          <h2>الأسئلة الشائعة حول الحاسبة العلمية</h2>
+          <div class="faq-list">
+            <details class="faq-item"><summary>ما الفرق بين وضع DEG ووضع RAD في الدوال المثلثية؟</summary><div class="faq-answer">وضع DEG يحسب الزوايا بالدرجات (مثلاً sin(30°) = 0.5 و cos(60°) = 0.5)، بينما وضع RAD يحسبها بالراديان (مثلاً sin(π/6) = 0.5).</div></details>
+            <details class="faq-item"><summary>ما الفرق بين زر log وزر ln؟</summary><div class="faq-answer">الدالة log تحسب اللوغاريتم العشري للأساس 10 (مثل log(100) = 2)، بينما الدالة ln تحسب اللوغاريتم الطبيعي للأساس النيبيري e (مثل ln(e) = 1).</div></details>
+            <details class="faq-item"><summary>كيف أستخدم أزرار الذاكرة MC و MR و M+ و M-؟</summary><div class="faq-answer">M+ يضيف النتيجة الحالية إلى الذاكرة، M- يطرحها من الذاكرة، MR يستدعي القيمة المحفوظة داخل المعادلة، وMC يمسح الذاكرة إلى الصفر.</div></details>
+            <details class="faq-item"><summary>كيف أحسب المضروب (!) والأسس والجذور؟</summary><div class="faq-answer">أدخل العدد ثم اضغط ! لحساب المضروب (مثل 5! = 120)، واستخدم x^y لحساب أي أس (مثل 2^10 = 1024)، و√ أو ∛ للجذر التربيعي والتكعيبي.</div></details>
+            <details class="faq-item"><summary>هل تدعم الحاسبة اختصارات لوحة المفاتيح وحفظ السجل؟</summary><div class="faq-answer">نعم، تدعم الأرقام والعمليات + - * / ^ % والأقواس، ومفتاح Enter للحساب وEsc للمسح، مع حفظ آخر 10 عمليات حسابية وإمكانية نسخ كل منها.</div></details>
+          </div>
+        </article>
+
+        <section class="related-section">
+          <h2 data-i18n="relatedTitle">حاسبات ذات صلة</h2>
+          <div class="related-grid">
+            <a href="percentage-calculator.html" class="calc-card" data-related-slug="percentage-calculator.html"><span class="calc-card-kicker">النسب المئوية</span><span class="calc-card-title">حاسبة النسبة المئوية</span><span class="calc-card-desc">حساب النسبة والزيادة والخصم بـ 3 أوضاع فورية.</span></a>
+            <a href="unit-converter.html" class="calc-card" data-related-slug="unit-converter.html"><span class="calc-card-kicker">تحويل الوحدات</span><span class="calc-card-title">محول الوحدات الشامل</span><span class="calc-card-desc">تحويل الطول والوزن والمساحة والحرارة والسرعة.</span></a>
+            <a href="gpa-calculator.html" class="calc-card" data-related-slug="gpa-calculator.html"><span class="calc-card-kicker">المعدل الجامعي</span><span class="calc-card-title">حاسبة المعدل الجامعي GPA</span><span class="calc-card-desc">حساب المعدل التراكمي من 4.0 و20 و100.</span></a>
+          </div>
+        </section>
+      </div>
+      <aside class="calc-sidebar" aria-label="Sidebar">
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-sidebar-footer" data-slot="sidebar-footer" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Google AdSense Here -->
+  <div class="ads-slot ads-mobile-sticky" data-slot="mobile-sticky-bottom" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span> <button type="button" class="ads-close-btn" aria-label="Close ad">×</button></div>
+
+  <footer id="site-footer" class="site-footer"><div class="container footer-inner"><a href="index.html" class="footer-brand-logo" aria-label="Hasiba - حاسبة"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" width="60" height="60" loading="lazy" /></a><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:contact@hasiba.online">contact@hasiba.online</a></nav><div class="footer-copy">© 2026 Hasiba (hasiba.online) — All rights reserved</div></div></footer>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/script.js"></script>
+  <script defer src="js/calculators.js"></script>
+</body>
+</html>

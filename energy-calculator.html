@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حاسبة استهلاك الكهرباء والوقود — التكلفة الشهرية والسنوية | Hasiba - حاسبة</title>
+  <meta name="description" content="احسب تكلفة استهلاك الأجهزة الكهربائية بالكيلوواط ساعة (kWh) وتكلفة استهلاك وقود السيارة شهرياً وسنوياً بأي عملة." />
+  <link rel="canonical" href="https://hasiba.online/energy-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasiba.online/energy-calculator.html" />
+  <meta property="og:title" content="حاسبة استهلاك الكهرباء والوقود | Hasiba - حاسبة" />
+  <meta property="og:description" content="حساب فاتورة الكهرباء للأجهزة ومصاريف الوقود للسيارات." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <meta property="og:image:width" content="1254" />
+  <meta property="og:image:height" content="1254" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('hasiba_theme')==='dark')document.documentElement.classList.add('dark');var l=localStorage.getItem('hasiba_lang')||'en';document.documentElement.lang=l;document.documentElement.dir=(l==='ar'||l==='ur')?'rtl':'ltr';}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "حاسبة الكهرباء والوقود - Hasiba",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "كيف أحسب استهلاك جهاز كهربائي بالكيلوواط؟", "acceptedAnswer": { "@type": "Answer", "text": "اقسم قدرة الجهاز بالواط على 1000 ثم اضرب في ساعات التشغيل اليومية وعدد أيام الشهر." } },
+          { "@type": "Question", "name": "كم يستهلك المكيف أو السخان عادة؟", "acceptedAnswer": { "@type": "Answer", "text": "يستهلك المكيف عادة ما بين 1200 إلى 2200 واط في الساعة حسب السعة وكفاءة الطاقة." } },
+          { "@type": "Question", "name": "كيف أحسب مصروف البنزين الشهري لسيارتي؟", "acceptedAnswer": { "@type": "Answer", "text": "اضرب المسافة الشهرية بالكيلومتر في معدل الاستهلاك (لتر/100كم) ثم اقسم على 100 واضرب في سعر اللتر." } },
+          { "@type": "Question", "name": "هل يمكن تعديل سعر الكيلوواط وسعر لتر الوقود؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم، كلا السعرين قابلان للتعديل الفوري ليتوافقا مع تعرفة الكهرباء والوقود في بلدك." } },
+          { "@type": "Question", "name": "كيف أقلل فاتورة الكهرباء الشهرية؟", "acceptedAnswer": { "@type": "Answer", "text": "بتقليل ساعات تشغيل الأجهزة عالية الواط (المكيفات والسخانات) وضبط الحرارة على 24 مئوية." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-calc-id="energy-calculator" data-calc-slug="energy-calculator.html">
+  <header id="site-header" class="site-header"><div class="container header-inner"><a href="index.html" class="brand-link" dir="ltr"><span class="brand-logo-wrap"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" class="brand-logo-img" width="34" height="34" /></span><span class="brand-text"><span class="brand-text-desktop">Hasiba - </span><span>حاسبة</span></span></a><nav class="footer-links" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container">
+    <!-- Google AdSense Here -->
+    <div class="ads-slot ads-header-banner" data-slot="header-banner" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <div class="page-with-sidebar">
+      <div class="calc-main-col">
+    <nav class="breadcrumbs"><a href="index.html" data-i18n="home">Home</a><span>/</span><span data-calc-breadcrumb>Electricity &amp; Fuel Cost Calculator</span></nav>
+
+    <div class="page-hero-head">
+      <h1 id="calc-h1">حاسبة استهلاك الكهرباء والوقود — حساب التكلفة الشهرية والسنوية</h1>
+      <p id="calc-subtitle" class="page-subtitle">احسب كمية وتكلفة استهلاك أي جهاز كهربائي بالكيلوواط ساعة، أو احسب استهلاك وقود سيارتك وتكلفته الشهرية والسنوية.</p>
+    </div>
+
+    <section class="calc-workspace">
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="inputsTitle">بيانات الاستهلاك</h2>
+        <div class="tabs-bar" role="tablist">
+          <button type="button" class="tab-btn active" data-energy-mode="electricity" data-lbl="enTabElec">Electricity Usage (kWh)</button>
+          <button type="button" class="tab-btn" data-energy-mode="fuel" data-lbl="enTabFuel">Fuel Consumption (Liters)</button>
+        </div>
+
+        <div id="elec-fields" class="form-grid">
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="en-watt" data-lbl="enWatt">Appliance Power (Watts)</label>
+              <input id="en-watt" type="number" class="form-input" value="1500" min="1" step="any" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="en-hours" data-lbl="enHours">Daily Usage Hours</label>
+              <input id="en-hours" type="number" class="form-input" value="6" min="0" max="24" step="0.5" />
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="en-days" data-lbl="enDays">Days per Month</label>
+              <input id="en-days" type="number" class="form-input" value="30" min="1" max="31" step="1" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="en-kwh-price"><span data-lbl="enKwhPrice">Price / kWh (editable)</span><span class="input-addon" data-currency-badge>USD</span></label>
+              <input id="en-kwh-price" type="number" class="form-input" value="0.18" min="0" step="0.01" placeholder="e.g. 0.15 USD / 0.18 SAR / 1.5 EGP / 5 DZD" />
+            </div>
+          </div>
+        </div>
+
+        <div id="fuel-fields" class="form-grid" style="display:none;">
+          <div class="field-group">
+            <label class="field-label" for="fl-dist" data-lbl="flDist">Monthly Distance (km)</label>
+            <input id="fl-dist" type="number" class="form-input" value="1200" min="0" step="any" />
+          </div>
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="fl-cons" data-lbl="flCons">Consumption (L / 100 km)</label>
+              <input id="fl-cons" type="number" class="form-input" value="8" min="0.1" step="0.1" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="fl-price"><span data-lbl="flPrice">Price / Liter (editable)</span><span class="input-addon" data-currency-badge>USD</span></label>
+              <input id="fl-price" type="number" class="form-input" value="1.0" min="0" step="0.01" placeholder="e.g. 1.00 USD / 2.18 SAR / 15 EGP / 45 DZD" />
+            </div>
+          </div>
+        </div>
+
+        <div id="calc-error" class="error-banner" role="alert"></div>
+        <div class="btn-row">
+          <button id="calc-btn" type="button" class="btn btn-primary" data-i18n="calculate">Calculate</button>
+          <button id="reset-btn" type="button" class="btn btn-secondary" data-i18n="reset">Reset</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="resultsTitle">النتائج الفورية</h2>
+        <div class="result-hero">
+          <div class="result-hero-label" data-lbl="enMonthlyHero">Monthly Cost</div>
+          <div id="res-monthly" class="result-hero-value">—</div>
+        </div>
+        <div class="metrics-grid">
+          <div class="metric-box"><div id="res-usage-lbl" class="metric-label" data-lbl="enUsageKwh">Monthly Usage (kWh)</div><div id="res-usage" class="metric-value">—</div></div>
+          <div class="metric-box"><div class="metric-label" data-lbl="enYearly">Estimated Yearly Cost</div><div id="res-yearly" class="metric-value">—</div></div>
+        </div>
+        <div class="notice-box" data-lbl="enNotice">Estimate only — electricity tariffs, tiered brackets, and fuel prices differ by country. Edit the unit price above to match your local utility or fuel station.</div>
+        <div class="action-bar">
+          <button type="button" class="action-btn" data-action="copy" data-i18n="copyResult">Copy Result</button>
+          <button type="button" class="action-btn" data-action="share" data-i18n="share">Share</button>
+          <button type="button" class="action-btn" data-action="print" data-i18n="printPdf">Print / PDF</button>
+        </div>
+      </div>
+    </section>
+
+        <!-- Google AdSense Here -->
+    <div class="ads-slot ads-in-calculator" data-slot="in-calculator" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <section class="chart-section">
+      <div class="chart-wrap">
+        <h3 class="chart-title" data-lbl="enChartTitle">Projected Cumulative Cost Over the Year</h3>
+        <canvas id="chart-energy" class="chart-canvas"></canvas>
+      </div>
+    </section>
+
+    <article class="seo-article">
+      <h2>كيف نحسب فاتورة الكهرباء واستهلاك الوقود؟</h2>
+      <p>سواء كنت تريد معرفة أثر تشغيل مكيف أو مدفأة على فاتورة الكهرباء المنزلية، أو ترغب في التخطيط لميزانية الوقود لسيارتك، توفر الحاسبة تبويبين سريعين لحساب الاستهلاك والتكلفة الشهرية والسنوية.</p>
+
+      <h2>المعادلات المستخدمة</h2>
+      <div class="formula-block">Electricity: kWh/month = (Watt / 1000) × Hours/day × Days/month
+Electricity Cost = kWh × Price_per_kWh
+Fuel: Liters/month = (Distance_km × Consumption_L_100km) / 100
+Fuel Cost = Liters × Price_per_Liter</div>
+
+            <!-- Google AdSense Here -->
+      <div class="ads-slot ads-in-article" data-slot="in-article" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+      <h2>أمثلة تطبيقية بالأرقام</h2>
+      <div class="example-box">
+        <ol>
+          <li><strong>مثال الكهرباء:</strong> جهاز قدرته 1,500 واط يعمل 6 ساعات يومياً لمدة 30 يوماً بسعر 0.18 للكيلوواط: الاستهلاك = <code>1.5 × 6 × 30 = 270 kWh</code>، التكلفة الشهرية = <code>270 × 0.18 = 48.60</code> والسنوية = <code>583.20</code>.</li>
+          <li><strong>مثال الوقود:</strong> سيارة تقطع 1,200 كم شهرياً باستهلاك 8 لتر/100كم وسعر اللتر 2.18: اللترات = <code>1200 × 8 / 100 = 96 لتر</code>، التكلفة الشهرية = <code>209.28</code>.</li>
+        </ol>
+      </div>
+
+      <h2>طريقة الاستخدام</h2>
+      <p>اختر تبويب الكهرباء أو الوقود، وأدخل قيم جهازك أو سيارتك وسعر الوحدة في بلدك لتحصل على النتيجة الفورية.</p>
+
+      <h2>الأسئلة الشائعة حول استهلاك الطاقة</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>أين أجد قدرة الجهاز بالواط (Watt)؟</summary><div class="faq-answer">تكون مطبوعة على ملصق المواصفات الخلفي أو أسفل الجهاز الكهربائي.</div></details>
+        <details class="faq-item"><summary>كيف أحسب أجهزة التدفئة بالواط؟</summary><div class="faq-answer">أغلب الدفايات الكهربائية تستهلك 1500 إلى 2500 واط عند التشغيل الكامل.</div></details>
+        <details class="faq-item"><summary>ما معدل استهلاك الوقود الاقتصادي للسيارات؟</summary><div class="faq-answer">يتراوح للسيارات الاقتصادية بين 5 و7 لتر لكل 100 كيلومتر، وللسيارات المتوسطة 8 إلى 10 لتر.</div></details>
+        <details class="faq-item"><summary>هل يمكن حساب التكلفة بعملتي المحلية؟</summary><div class="faq-answer">نعم، غيّر العملة من الشريط العلوي وأدخل سعر الكيلوواط أو اللتر بعملتك.</div></details>
+        <details class="faq-item"><summary>لماذا قد تختلف الفاتورة الفعلية عن المحسوبة؟</summary><div class="faq-answer">بسبب نظام الشرائح التصاعدي للكهرباء أو رسوم العداد الثابتة واختلاف قيادة السيارة داخل المدن.</div></details>
+      </div>
+    </article>
+
+    <section class="related-section">
+      <h2 data-i18n="relatedTitle">حاسبات ذات صلة</h2>
+      <div class="related-grid">
+        <a href="car-loan-calculator.html" class="calc-card" data-related-slug="car-loan-calculator.html"><span class="calc-card-kicker">سيارات</span><span class="calc-card-title">حاسبة تمويل السيارات</span><span class="calc-card-desc">احسب القسط الشهري بجانب مصاريف الوقود.</span></a>
+        <a href="construction-calculator.html" class="calc-card" data-related-slug="construction-calculator.html"><span class="calc-card-kicker">منزل</span><span class="calc-card-title">حاسبة تكلفة البناء</span><span class="calc-card-desc">قدّر تكلفة بناء منزلك بالمتر المربع.</span></a>
+        <a href="unit-converter.html" class="calc-card" data-related-slug="unit-converter.html"><span class="calc-card-kicker">وحدات</span><span class="calc-card-title">محول الوحدات الشامل</span><span class="calc-card-desc">تحويل المسافات والسرعات والكميات.</span></a>
+      </div>
+    </section>
+      </div>
+      <aside class="calc-sidebar" aria-label="Sidebar">
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-sidebar-footer" data-slot="sidebar-footer" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Google AdSense Here -->
+  <div class="ads-slot ads-mobile-sticky" data-slot="mobile-sticky-bottom" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span> <button type="button" class="ads-close-btn" aria-label="Close ad">×</button></div>
+
+  <footer id="site-footer" class="site-footer"><div class="container footer-inner"><a href="index.html" class="footer-brand-logo" aria-label="Hasiba - حاسبة"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" width="60" height="60" loading="lazy" /></a><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:contact@hasiba.online">contact@hasiba.online</a></nav><div class="footer-copy">© 2026 Hasiba (hasiba.online) — All rights reserved</div></div></footer>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/script.js"></script>
+  <script defer src="js/calculators.js"></script>
+</body>
+</html>

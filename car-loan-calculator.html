@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حاسبة تمويل السيارات — القسط الشهري وإجمالي التكلفة | Hasiba - حاسبة</title>
+  <meta name="description" content="احسب قسط السيارة الشهري مع الدفعة الأولى وإجمالي الفوائد والتكلفة الإجمالية للسيارة مع جدول السداد والرسم البياني." />
+  <link rel="canonical" href="https://hasiba.online/car-loan-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasiba.online/car-loan-calculator.html" />
+  <meta property="og:title" content="حاسبة تمويل السيارات | Hasiba - حاسبة" />
+  <meta property="og:description" content="حساب قسط تمويل السيارة وإجمالي التكلفة والفوائد." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <meta property="og:image:width" content="1254" />
+  <meta property="og:image:height" content="1254" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('hasiba_theme')==='dark')document.documentElement.classList.add('dark');var l=localStorage.getItem('hasiba_lang')||'en';document.documentElement.lang=l;document.documentElement.dir=(l==='ar'||l==='ur')?'rtl':'ltr';}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "حاسبة تمويل السيارات - Hasiba",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "كيف يُحسب مبلغ تمويل السيارة؟", "acceptedAnswer": { "@type": "Answer", "text": "مبلغ التمويل يساوي سعر السيارة مطروحاً منه الدفعة الأولى المقدمة." } },
+          { "@type": "Question", "name": "ما هو القسط الشهري المناسب مقارنة بالراتب؟", "acceptedAnswer": { "@type": "Answer", "text": "يوصي المستشارون الماليون ألا يتجاوز قسط السيارة 15% إلى 20% من صافي الدخل الشهري." } },
+          { "@type": "Question", "name": "هل تشمل التكلفة الإجمالية الدفعة الأولى؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم، التكلفة الإجمالية للسيارة = الدفعة الأولى + (القسط الشهري × عدد الأشهر)." } },
+          { "@type": "Question", "name": "ماذا إذا اشتريت السيارة بالتقسيط بدون فوائد (0%)؟", "acceptedAnswer": { "@type": "Answer", "text": "أدخل 0 في خانة الفائدة وستقسم الحاسبة المبلغ المتبقي بالتساوي على الأشهر." } },
+          { "@type": "Question", "name": "هل تقلل الدفعة الأولى الكبيرة من الفوائد؟", "acceptedAnswer": { "@type": "Answer", "text": "بالتأكيد، كلما زادت الدفعة الأولى قلّ أصل التمويل وبالتالي انخفضت الفوائد المدفوعة." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-calc-id="car-loan-calculator" data-calc-slug="car-loan-calculator.html">
+  <header id="site-header" class="site-header"><div class="container header-inner"><a href="index.html" class="brand-link" dir="ltr"><span class="brand-logo-wrap"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" class="brand-logo-img" width="34" height="34" /></span><span class="brand-text"><span class="brand-text-desktop">Hasiba - </span><span>حاسبة</span></span></a><nav class="footer-links" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container">
+    <!-- Google AdSense Here -->
+    <div class="ads-slot ads-header-banner" data-slot="header-banner" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <div class="page-with-sidebar">
+      <div class="calc-main-col">
+    <nav class="breadcrumbs"><a href="index.html" data-i18n="home">Home</a><span>/</span><span data-calc-breadcrumb>Car Loan Calculator</span></nav>
+
+    <div class="page-hero-head">
+      <h1 id="calc-h1">حاسبة تمويل السيارات — حساب القسط الشهري والتكلفة</h1>
+      <p id="calc-subtitle" class="page-subtitle">احسب قسط قرض السيارة الشهري بعد خصم الدفعة الأولى مع إجمالي الفوائد والتكلفة الكلية وجدول السداد.</p>
+    </div>
+
+    <section class="calc-workspace">
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="inputsTitle">بيانات الحساب</h2>
+        <div class="form-grid">
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="car-price"><span data-lbl="carPrice">Car Price</span><span class="input-addon" data-currency-badge>USD</span></label>
+              <input id="car-price" type="number" class="form-input" value="120000" min="1" step="any" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="car-down"><span data-lbl="carDown">Down Payment</span><span class="input-addon" data-currency-badge>USD</span></label>
+              <input id="car-down" type="number" class="form-input" value="24000" min="0" step="any" />
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="car-rate" data-lbl="interestRate">Annual Interest Rate (%)</label>
+              <input id="car-rate" type="number" class="form-input" value="4.5" min="0" max="50" step="0.1" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="car-months" data-lbl="carMonths">Loan Term (Months)</label>
+              <input id="car-months" type="number" class="form-input" value="60" min="1" max="120" step="1" />
+            </div>
+          </div>
+          <div id="calc-error" class="error-banner" role="alert"></div>
+          <div class="btn-row">
+            <button id="calc-btn" type="button" class="btn btn-primary" data-i18n="calculate">احسب الآن</button>
+            <button id="reset-btn" type="button" class="btn btn-secondary" data-i18n="reset">إعادة ضبط</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title" data-i18n="resultsTitle">النتائج الفورية</h2>
+        <div class="result-hero">
+          <div class="result-hero-label" data-lbl="carMonthlyHero">Monthly Car Payment</div>
+          <div id="res-monthly" class="result-hero-value">—</div>
+        </div>
+        <div class="metrics-grid">
+          <div class="metric-box"><div class="metric-label" data-lbl="carLoanAmt">Financed Amount</div><div id="res-loan-amt" class="metric-value">—</div></div>
+          <div class="metric-box"><div class="metric-label" data-lbl="totalInterest">Total Interest</div><div id="res-interest" class="metric-value">—</div></div>
+          <div class="metric-box"><div class="metric-label" data-lbl="carTotalCost">Total Car Cost</div><div id="res-total-cost" class="metric-value">—</div></div>
+        </div>
+        <div class="action-bar">
+          <button type="button" class="action-btn" data-action="copy" data-i18n="copyResult">Copy Result</button>
+          <button type="button" class="action-btn" data-action="share" data-i18n="share">Share</button>
+          <button type="button" class="action-btn" data-action="print" data-i18n="printPdf">Print / PDF</button>
+        </div>
+      </div>
+    </section>
+
+        <!-- Google AdSense Here -->
+    <div class="ads-slot ads-in-calculator" data-slot="in-calculator" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <section class="chart-section">
+      <div class="chart-wrap">
+        <h3 class="chart-title" data-lbl="carChartTitle">Total Car Financing Breakdown</h3>
+        <canvas id="chart-car" class="chart-canvas"></canvas>
+      </div>
+    </section>
+
+    <section class="table-section">
+      <h2 class="panel-title" data-lbl="carTableTitle">Auto Loan Payment Schedule</h2>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead><tr><th data-lbl="colMonth">Month</th><th data-lbl="colPayment">Payment</th><th data-lbl="colPrincipal">Principal</th><th data-lbl="colInterest">Interest</th><th data-lbl="colBalance">Remaining Balance</th></tr></thead>
+          <tbody id="car-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <article class="seo-article">
+      <h2>ما هي حاسبة تمويل السيارات؟</h2>
+      <p>تساعدك حاسبة تمويل السيارات على مقارنة عروض البنوك والوكالات قبل شراء سيارة جديدة أو مستعملة، عبر حساب القسط الشهري الصافي ومعرفة المبلغ الإضافي المدفوع كفوائد أو أرباح تمويلية.</p>
+
+      <h2>معادلة تمويل السيارة</h2>
+      <div class="formula-block">Loan = Car Price - Down Payment
+r = Annual Rate / 12 / 100
+Monthly = Loan × r × (1 + r)^n / ((1 + r)^n - 1)
+Total Cost = Down Payment + (Monthly × n)</div>
+
+            <!-- Google AdSense Here -->
+      <div class="ads-slot ads-in-article" data-slot="in-article" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+      <h2>مثال تطبيقي بالأرقام خطوة بخطوة</h2>
+      <div class="example-box">
+        <p><strong>المعطيات:</strong> سيارة بسعر 120,000، دفعة أولى 24,000، فائدة سنوية 4.5%، المدة 60 شهراً.</p>
+        <ol>
+          <li>مبلغ التمويل = 120,000 - 24,000 = <strong>96,000</strong>.</li>
+          <li>الفائدة الشهرية <code>r = 4.5 / 12 / 100 = 0.00375</code>.</li>
+          <li>القسط الشهري = <strong>1,789.73</strong>.</li>
+          <li>إجمالي الفوائد = (1,789.73 × 60) - 96,000 = <strong>11,383.80</strong>.</li>
+          <li>التكلفة الإجمالية للسيارة = 24,000 + 107,383.80 = <strong>131,383.80</strong>.</li>
+        </ol>
+      </div>
+
+      <h2>طريقة الاستخدام</h2>
+      <p>أدخل سعر السيارة والدفعة المقدمة، ثم حدد نسبة التمويل وعدد الأشهر (مثلاً 36 أو 48 أو 60 شهراً) لتظهر النتائج والجدول مباشرة.</p>
+
+      <h2>الأسئلة الشائعة حول تمويل السيارات</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>ما هي مدة تمويل السيارات الشائعة؟</summary><div class="faq-answer">تتراوح عادة بين 36 شهراً (3 سنوات) و60 شهراً (5 سنوات).</div></details>
+        <details class="faq-item"><summary>هل تقليل مدة التمويل أفضل؟</summary><div class="faq-answer">نعم، كلما قصرت المدة زاد القسط الشهري قليلاً لكن انخفض إجمالي الفوائد بشكل ملحوظ.</div></details>
+        <details class="faq-item"><summary>كيف أحول الفائدة المسطحة (Flat Rate) إلى متناقصة؟</summary><div class="faq-answer">معدل الفائدة المتناقصة (APR) يعادل تقريباً ضعف معدل الفائدة المسطحة المعلن في بعض المعارض.</div></details>
+        <details class="faq-item"><summary>ماذا يحدث إذا كانت الدفعة الأولى أكبر من سعر السيارة؟</summary><div class="faq-answer">تظهر الحاسبة تنبيهاً بأن القيمة غير منطقية لتجنب النتائج السالبة.</div></details>
+        <details class="faq-item"><summary>هل يمكن حساب استهلاك وقود السيارة أيضاً؟</summary><div class="faq-answer">نعم، يمكنك استخدام حاسبة الكهرباء والوقود في موقعنا لمعرفة تكلفة البنزين الشهرية.</div></details>
+      </div>
+    </article>
+
+    <section class="related-section">
+      <h2 data-i18n="relatedTitle">حاسبات ذات صلة</h2>
+      <div class="related-grid">
+        <a href="loan-calculator.html" class="calc-card" data-related-slug="loan-calculator.html"><span class="calc-card-kicker">قروض</span><span class="calc-card-title">حاسبة القروض</span><span class="calc-card-desc">حاسبة القروض الشخصية والعقارية.</span></a>
+        <a href="energy-calculator.html" class="calc-card" data-related-slug="energy-calculator.html"><span class="calc-card-kicker">وقود</span><span class="calc-card-title">حاسبة الكهرباء والوقود</span><span class="calc-card-desc">احسب مصاريف البنزين الشهرية للسيارة.</span></a>
+        <a href="salary-calculator.html" class="calc-card" data-related-slug="salary-calculator.html"><span class="calc-card-kicker">راتب</span><span class="calc-card-title">حاسبة الراتب الصافي</span><span class="calc-card-desc">اعرف صافي دخلك قبل الالتزام بقسط.</span></a>
+      </div>
+    </section>
+      </div>
+      <aside class="calc-sidebar" aria-label="Sidebar">
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-sidebar-footer" data-slot="sidebar-footer" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Google AdSense Here -->
+  <div class="ads-slot ads-mobile-sticky" data-slot="mobile-sticky-bottom" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span> <button type="button" class="ads-close-btn" aria-label="Close ad">×</button></div>
+
+  <footer id="site-footer" class="site-footer"><div class="container footer-inner"><a href="index.html" class="footer-brand-logo" aria-label="Hasiba - حاسبة"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" width="60" height="60" loading="lazy" /></a><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:contact@hasiba.online">contact@hasiba.online</a></nav><div class="footer-copy">© 2026 Hasiba (hasiba.online) — All rights reserved</div></div></footer>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/script.js"></script>
+  <script defer src="js/calculators.js"></script>
+</body>
+</html>

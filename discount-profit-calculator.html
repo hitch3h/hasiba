@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discount &amp; Profit Margin Calculator — حاسبة الخصم وهامش الربح | Hasiba - حاسبة</title>
+  <meta name="description" content="Calculate final sale price and savings from any discount %, or calculate net profit, profit margin %, and markup % from cost and selling price." />
+  <link rel="canonical" href="https://hasiba.online/discount-profit-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasiba.online/discount-profit-calculator.html" />
+  <meta property="og:title" content="Discount &amp; Profit Margin Calculator | Hasiba - حاسبة" />
+  <meta property="og:description" content="Two-in-one Discount and Profit Margin / Markup calculator with visual chart and multi-currency support." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <meta property="og:image:width" content="1254" />
+  <meta property="og:image:height" content="1254" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:image" content="https://hasiba.online/assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem('hasiba_theme')==='dark')document.documentElement.classList.add('dark');var l=localStorage.getItem('hasiba_lang')||'en';document.documentElement.lang=l;document.documentElement.dir=(l==='ar'||l==='ur')?'rtl':'ltr';}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Discount & Profit Margin Calculator - Hasiba",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What is the difference between Profit Margin % and Markup %?", "acceptedAnswer": { "@type": "Answer", "text": "Profit Margin divides profit by the selling price: (Sell - Cost) / Sell × 100. Markup divides profit by the cost price: (Sell - Cost) / Cost × 100." } },
+          { "@type": "Question", "name": "How do I calculate a discount and savings?", "acceptedAnswer": { "@type": "Answer", "text": "Multiply Original Price × Discount % / 100 to get Savings, then subtract Savings from the Original Price. For example, 20% off 500 saves 100 for a final price of 400." } },
+          { "@type": "Question", "name": "If cost is 80 and selling price is 100, what are margin and markup?", "acceptedAnswer": { "@type": "Answer", "text": "Profit is 20. Margin is (20 / 100) × 100 = 20%, while Markup is (20 / 80) × 100 = 25%." } },
+          { "@type": "Question", "name": "Can margin % exceed 100%?", "acceptedAnswer": { "@type": "Answer", "text": "Gross profit margin cannot exceed 100% when cost is positive, whereas markup % can easily exceed 100%." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-calc-id="discount-profit-calculator" data-calc-slug="discount-profit-calculator.html">
+  <header id="site-header" class="site-header"><div class="container header-inner"><a href="index.html" class="brand-link" dir="ltr"><span class="brand-logo-wrap"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" class="brand-logo-img" width="34" height="34" /></span><span class="brand-text"><span class="brand-text-desktop">Hasiba - </span><span>حاسبة</span></span></a><nav class="footer-links" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container">
+    <!-- Google AdSense Here -->
+    <div class="ads-slot ads-header-banner" data-slot="header-banner" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+    <div class="page-with-sidebar">
+      <div class="calc-main-col">
+        <nav class="breadcrumbs"><a href="index.html" data-i18n="home">Home</a><span>/</span><span data-calc-breadcrumb>Discount &amp; Profit Margin Calculator</span></nav>
+
+        <div class="page-hero-head">
+          <h1 id="calc-h1">حاسبة الخصم وهامش الربح</h1>
+          <p id="calc-subtitle" class="page-subtitle">حساب السعر بعد الخصم ومبلغ التوفير، أو حساب الربح وهامش الربح % ونسبة الزيادة Markup %.</p>
+        </div>
+
+        <section class="calc-workspace">
+          <div class="panel">
+            <h2 class="panel-title" data-i18n="inputsTitle">Calculation Inputs</h2>
+            <div class="tabs-bar">
+              <button type="button" class="tab-btn active" data-dp-mode="discount" data-lbl="dpTabDiscount">Discount Calculator</button>
+              <button type="button" class="tab-btn" data-dp-mode="profit" data-lbl="dpTabProfit">Profit Margin &amp; Markup</button>
+            </div>
+
+            <div id="dp-discount-fields" class="form-grid-2">
+              <div class="field-group">
+                <label class="field-label" for="dp-orig"><span data-lbl="dpOrigPrice">Original Price</span><span class="input-addon" data-currency-badge>USD</span></label>
+                <input id="dp-orig" type="number" class="form-input" value="500" min="0" step="any" required />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="dp-disc" data-lbl="dpDiscPct">Discount (%)</label>
+                <input id="dp-disc" type="number" class="form-input" value="20" min="0" max="100" step="0.1" />
+              </div>
+            </div>
+
+            <div id="dp-profit-fields" class="form-grid-2" style="display:none;">
+              <div class="field-group">
+                <label class="field-label" for="dp-cost"><span data-lbl="dpCostPrice">Cost Price</span><span class="input-addon" data-currency-badge>USD</span></label>
+                <input id="dp-cost" type="number" class="form-input" value="80" min="0.01" step="any" />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="dp-sell"><span data-lbl="dpSellPrice">Selling Price</span><span class="input-addon" data-currency-badge>USD</span></label>
+                <input id="dp-sell" type="number" class="form-input" value="100" min="0.01" step="any" />
+              </div>
+            </div>
+
+            <div id="calc-error" class="error-banner" role="alert"></div>
+            <div class="btn-row" style="margin-top:12px;">
+              <button id="calc-btn" type="button" class="btn btn-primary" data-i18n="calculate">Calculate</button>
+              <button id="reset-btn" type="button" class="btn btn-secondary" data-i18n="reset">Reset</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2 class="panel-title" data-i18n="resultsTitle">Instant Results</h2>
+            <div class="result-hero">
+              <div id="res-dp-hero-lbl" class="result-hero-label" data-lbl="dpFinalPrice">Final Price</div>
+              <div id="res-dp-hero" class="result-hero-value">—</div>
+            </div>
+
+            <div id="dp-discount-metrics" class="metrics-grid">
+              <div class="metric-box"><div class="metric-label" data-lbl="dpYouSave">You Save</div><div id="res-dp-save" class="metric-value">—</div></div>
+              <div class="metric-box"><div class="metric-label" data-lbl="dpPaidPct">Paid % of Original</div><div id="res-dp-paid" class="metric-value">—</div></div>
+            </div>
+
+            <div id="dp-profit-metrics" class="metrics-grid" style="display:none;">
+              <div class="metric-box"><div class="metric-label" data-lbl="dpMarginPct">Profit Margin %</div><div id="res-dp-margin" class="metric-value">—</div></div>
+              <div class="metric-box"><div class="metric-label" data-lbl="dpMarkupPct">Markup %</div><div id="res-dp-markup" class="metric-value">—</div></div>
+            </div>
+
+            <div class="notice-box" data-lbl="dpMarginNote">Margin % = (Sell − Cost) / Sell × 100 | Markup % = (Sell − Cost) / Cost × 100</div>
+
+            <div class="action-bar">
+              <button type="button" class="action-btn" data-action="copy" data-i18n="copyResult">Copy Result</button>
+              <button type="button" class="action-btn" data-action="share" data-i18n="share">Share</button>
+              <button type="button" class="action-btn" data-action="print" data-i18n="printPdf">Print / PDF</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-in-calculator" data-slot="in-calculator" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+        <section class="chart-section">
+          <div class="chart-wrap">
+            <h3 id="dp-chart-title" class="chart-title" data-lbl="dpChartDiscountTitle">Final Price vs. Savings</h3>
+            <canvas id="chart-dp" class="chart-canvas"></canvas>
+          </div>
+        </section>
+
+        <article class="seo-article">
+          <h2>Discount vs. Profit Margin &amp; Markup Explained</h2>
+          <p>Shoppers use discount percentages to find the final checkout price and savings, while merchants and e-commerce sellers rely on <strong>Profit Margin %</strong> and <strong>Markup %</strong> to price inventory profitably without confusing the two metrics.</p>
+
+          <div class="formula-block">Discount Mode:
+You Save = Original Price × (Discount % / 100)
+Final Price = Original Price − You Save
+
+Profit Mode:
+Profit = Selling Price − Cost Price
+Profit Margin % = ((Selling Price − Cost Price) / Selling Price) × 100
+Markup % = ((Selling Price − Cost Price) / Cost Price) × 100</div>
+
+          <!-- Google AdSense Here -->
+          <div class="ads-slot ads-in-article" data-slot="in-article" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+
+          <h2>Worked Examples</h2>
+          <div class="example-box">
+            <p><strong>Example 1 (Discount):</strong> An item costs <code>500</code> with a <code>20%</code> discount.</p>
+            <ol>
+              <li>You Save = <code>500 × 20% = 100</code>.</li>
+              <li>Final Price = <code>500 − 100 = 400</code> (80% paid).</li>
+            </ol>
+            <p style="margin-top:10px;"><strong>Example 2 (Profit Margin vs Markup):</strong> Cost Price = <code>80</code>, Selling Price = <code>100</code>.</p>
+            <ol>
+              <li>Profit Amount = <code>100 − 80 = 20</code>.</li>
+              <li>Profit Margin % = <code>(20 / 100) × 100 = 20.00%</code>.</li>
+              <li>Markup % = <code>(20 / 80) × 100 = 25.00%</code>.</li>
+            </ol>
+          </div>
+
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item"><summary>Why is Profit Margin lower than Markup for the same product?</summary><div class="faq-answer">Because Margin divides profit by the larger selling price, whereas Markup divides the exact same profit by the smaller cost price.</div></details>
+            <details class="faq-item"><summary>What happens if Selling Price is lower than Cost Price?</summary><div class="faq-answer">The calculator accurately displays a negative net loss, negative margin %, and negative markup % so you immediately see the loss per unit.</div></details>
+            <details class="faq-item"><summary>Can I change the currency symbol?</summary><div class="faq-answer">Yes, select any of the 15 currencies in the top header and all prices and charts update immediately.</div></details>
+          </div>
+        </article>
+
+        <section class="related-section">
+          <h2 data-i18n="relatedTitle">Related Calculators</h2>
+          <div class="related-grid">
+            <a href="vat-calculator.html" class="calc-card" data-related-slug="vat-calculator.html"><span class="calc-card-kicker">Taxes &amp; VAT</span><span class="calc-card-title">VAT Calculator</span><span class="calc-card-desc">Add or remove VAT for invoices and retail prices.</span></a>
+            <a href="percentage-calculator.html" class="calc-card" data-related-slug="percentage-calculator.html"><span class="calc-card-kicker">Percentages</span><span class="calc-card-title">Percentage Calculator</span><span class="calc-card-desc">Quick percentage calculations across 3 modes.</span></a>
+            <a href="currency-converter.html" class="calc-card" data-related-slug="currency-converter.html"><span class="calc-card-kicker">Currencies</span><span class="calc-card-title">Currency Converter</span><span class="calc-card-desc">Convert prices across 15 global currencies.</span></a>
+          </div>
+        </section>
+      </div>
+      <aside class="calc-sidebar" aria-label="Sidebar">
+        <!-- Google AdSense Here -->
+        <div class="ads-slot ads-sidebar-footer" data-slot="sidebar-footer" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Google AdSense Here -->
+  <div class="ads-slot ads-mobile-sticky" data-slot="mobile-sticky-bottom" aria-label="Advertisement"><!-- Google AdSense Here --> <span data-i18n="adLabel">Advertisement - إعلان</span> <button type="button" class="ads-close-btn" aria-label="Close ad">×</button></div>
+
+  <footer id="site-footer" class="site-footer"><div class="container footer-inner"><a href="index.html" class="footer-brand-logo" aria-label="Hasiba - حاسبة"><img src="assets/aistudio/file_0000000065f881f489311847cb6c2bfd_69be9563.png" alt="Hasiba - حاسبة" width="60" height="60" loading="lazy" /></a><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:contact@hasiba.online">contact@hasiba.online</a></nav><div class="footer-copy">© 2026 Hasiba (hasiba.online) — All rights reserved</div></div></footer>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/script.js"></script>
+  <script defer src="js/calculators.js"></script>
+</body>
+</html>
