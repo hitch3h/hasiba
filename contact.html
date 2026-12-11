@@ -51,27 +51,13 @@
     <nav class="breadcrumbs"><a href="index.html" data-i18n="home">Home</a><span>/</span><span data-i18n="contact">Contact</span></nav>
     <div class="panel" style="max-width: 760px;">
       <h1 data-i18n="contact" style="margin-top:0;">Contact Us</h1>
-      <p style="color:var(--text-muted);" data-lbl="contactIntro">We welcome your questions, feedback, and requests for new calculators via email at: contact@hasiba.online</p>
-      <p style="margin-bottom:16px;"><strong>Email:</strong> <a href="mailto:contact@hasiba.online" style="color:var(--teal);font-weight:700;">contact@hasiba.online</a></p>
-      <form id="contact-form" class="form-grid" novalidate>
-        <div class="field-group">
-          <label class="field-label" for="c-name" data-lbl="contactNameLbl">Full Name</label>
-          <input id="c-name" type="text" class="form-input" required data-lbl-placeholder="contactNamePh" placeholder="John Doe" />
+      <p style="color:var(--text-muted);" data-lbl="contactIntro">For any questions, feedback, or calculator suggestions, reach us directly via our official email:</p>
+      <div class="metric-box" style="margin-top:16px;">
+        <div class="metric-label" data-lbl="contactEmailLbl">Email Address</div>
+        <div class="metric-value" style="font-size:1.15rem;word-break:break-word;">
+          <span>Email: </span><a href="mailto:contact@hasiba.online" style="color:var(--teal);font-weight:700;text-decoration:underline;">contact@hasiba.online</a>
         </div>
-        <div class="field-group">
-          <label class="field-label" for="c-email" data-lbl="contactEmailLbl">Email Address</label>
-          <input id="c-email" type="email" class="form-input" required placeholder="name@example.com" />
-        </div>
-        <div class="field-group">
-          <label class="field-label" for="c-msg" data-lbl="contactMsgLbl">Message</label>
-          <textarea id="c-msg" rows="4" class="form-input" required data-lbl-placeholder="contactMsgPh" placeholder="Write your message here..."></textarea>
-        </div>
-        <div id="calc-error" class="error-banner" role="alert"></div>
-        <div id="contact-ok" class="success-box" style="display:none;" data-lbl="contactOk">Your message has been prepared! Please send it directly to contact@hasiba.online.</div>
-        <div class="btn-row">
-          <button type="submit" class="btn btn-primary" data-lbl="contactSendBtn">Send Message</button>
-        </div>
-      </form>
+      </div>
     </div>
   </main>
   <!-- Google AdSense Here -->
@@ -81,23 +67,5 @@
   <script defer src="js/charts.js"></script>
   <script defer src="js/common.js"></script>
   <script defer src="js/script.js"></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      var form = document.getElementById('contact-form');
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        Hasiba.clearError();
-        var name = document.getElementById('c-name').value.trim();
-        var email = document.getElementById('c-email').value.trim();
-        var msg = document.getElementById('c-msg').value.trim();
-        if (!name || !email || email.indexOf('@') === -1 || !msg) {
-          Hasiba.showError(HasibaI18n.lbl('contactErr'));
-          return;
-        }
-        document.getElementById('contact-ok').style.display = 'block';
-        form.reset();
-      });
-    });
-  </script>
 </body>
 </html>

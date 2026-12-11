@@ -544,7 +544,17 @@ window.HasibaI18n = (function () {
     aboutP2: { ar: 'صُممت كل حاسبة بالاعتماد على المعادلات الرياضية والمالية والطبية القياسية (مثل معادلة الاستهلاك البنكي القياسية، وميزان ميفلين-سانت جوير للسعرات، وقواعد الفرائض الشرعية المبسطة) مع التحقق الفوري من المدخلات لتجنب أي أخطاء.', en: 'Each calculator uses standard mathematical, financial, and medical formulas (such as standard amortization, Mifflin-St Jeor BMR/TDEE, and verified inheritance share rules) with instant input validation.' },
     aboutH2Global: { ar: 'تغطية عالمية بـ 9 لغات و15 عملة', en: 'Global Coverage in 9 Languages & 15 Currencies' },
     aboutP3: { ar: 'نخدم المستخدمين في العالم العربي والعالم بدعم كامل للغة العربية (RTL) إضافة إلى الإنجليزية، الفرنسية، الإسبانية، التركية، الألمانية، الإندونيسية، الأردية، والهندية، مع ربط تلقائي بـ 15 عملة.', en: 'We serve users worldwide with full RTL/LTR support across 9 languages (English, Arabic, French, Spanish, Turkish, German, Indonesian, Urdu, and Hindi) alongside 15 international currencies.' },
-    contactIntro: { ar: 'يسعدنا استقبال استفساراتكم واقتراحاتكم لإضافة حاسبات جديدة أو تحسين دقة الأدوات الحالية عبر البريد الإلكتروني: contact@hasiba.online', en: 'We welcome your questions, feedback, and requests for new calculators via email at: contact@hasiba.online' },
+    contactIntro: {
+      ar: 'لأي استفسارات أو اقتراحات أو ملاحظات، تواصلوا معنا مباشرة عبر البريد الإلكتروني الرسمي:',
+      en: 'For any questions, feedback, or calculator suggestions, reach us directly via our official email:',
+      fr: 'Pour toute question ou suggestion, contactez-nous directement par e-mail :',
+      es: 'Para consultas o sugerencias, contáctenos directamente por correo electrónico:',
+      tr: 'Soru ve önerileriniz için bize doğrudan e-posta ile ulaşabilirsiniz:',
+      de: 'Bei Fragen oder Vorschlägen erreichen Sie uns direkt per E-Mail:',
+      id: 'Untuk pertanyaan atau saran, hubungi kami langsung melalui email resmi kami:',
+      ur: 'کسی بھی سوال یا تجویز کے لیے براہ راست ہمارے سرکاری ای میل پر رابطہ کریں:',
+      hi: 'किसी भी प्रश्न या सुझाव के लिए सीधे हमारे आधिकारिक ईमेल पर संपर्क करें:'
+    },
     contactNameLbl: { ar: 'الاسم الكامل', en: 'Full Name', fr: 'Nom complet', es: 'Nombre completo', tr: 'Ad Soyad', de: 'Vollständiger Name', id: 'Nama Lengkap', ur: 'پورا نام', hi: 'पूरा नाम' },
     contactNamePh: { ar: 'أحمد محمد', en: 'John Doe' },
     contactEmailLbl: { ar: 'البريد الإلكتروني', en: 'Email Address', fr: 'Adresse e-mail', es: 'Correo electrónico', tr: 'E-posta Adresi', de: 'E-Mail-Adresse', id: 'Alamat Email', ur: 'ای میل ایڈریس', hi: 'ईमेल पता' },
