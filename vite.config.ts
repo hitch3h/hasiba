@@ -32,7 +32,7 @@ export default defineConfig(() => {
             }
           }
 
-          for (const file of ['sitemap.xml', 'robots.txt']) {
+          for (const file of ['sitemap.xml', 'robots.txt', 'ads.txt']) {
             const srcFile = path.resolve(__dirname, file);
             const destFile = path.resolve(distDir, file);
             if (fs.existsSync(srcFile)) {
